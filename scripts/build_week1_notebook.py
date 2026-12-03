@@ -54,18 +54,18 @@ def build_notebook(run_full_eval: bool = False) -> dict:
 
     cell0_md = """# Group G23 — Week 1: Checkpoint Audit & Unified 5-Metric Push-T Baseline (`PushT_CEM`)
 
-**Đề tài:** *Actor-Critic Policy Learning with Latent Rewards in Causal-JEPA* (`arXiv:2602.11389`)
+**Topic:** *Actor-Critic Policy Learning with Latent Rewards in Causal-JEPA* (`arXiv:2602.11389`)
 
-Notebook tự chứa này thực hiện trọn vẹn **Tuần 1**:
-1. Giải nén code Tuần 1 (`diagnostics/`, `scripts/`, `tests/`) vào `/kaggle/working/project` và chạy unit tests.
-2. Cài đặt `galilai-group/cjepa` + 3 thư viện third-party pinned commit (`stable-pretraining@92b5841`, `stable-worldmodel@221ac82`, `nerv@v0.1.0`).
-3. Tải checkpoint pre-trained `pusht_videosaur_1_epoch_30_object.ckpt` (`HazelNam/CJEPA`) và dataset `pusht_expert_train` / `pusht_expert_smoke`.
-4. Chạy **Checkpoint Audit** (`audit_cjepa_ckpt.py`) → xuất JSON cấu trúc `action_encoder`, FP16/FP32, và attention `w_s`.
-5. Chạy **Unified 5-Metric Smoke Eval** (`eval_pusht_unified.py`, 4 episodes) → kiểm chứng đủ 5 metrics (`success_rate`, `coverage_pct`, `steps_to_success`, `inference_time_ms`, `returned_reward_history`).
-6. *(Tùy chọn)* Đặt `RUN_FULL_EVAL=1` ở Cell cuối để chạy full **5 seeds × 50 episodes** cho `PushT_CEM` trên 2×T4.
+This self-contained notebook executes the full **Week 1** pipeline:
+1. Extract Week 1 code (`diagnostics/`, `scripts/`, `tests/`) into `/kaggle/working/project` and run unit tests.
+2. Install `galilai-group/cjepa` + 3 pinned third-party dependencies (`stable-pretraining@92b5841`, `stable-worldmodel@221ac82`, `nerv@v0.1.0`).
+3. Download the pre-trained checkpoint `pusht_videosaur_1_epoch_30_object.ckpt` (`HazelNam/CJEPA`) and `pusht_expert_train` / `pusht_expert_smoke` datasets.
+4. Run **Checkpoint Audit** (`audit_cjepa_ckpt.py`) to export JSON inspecting `action_encoder`, FP16/FP32, and attention weights `w_s`.
+5. Run **Unified 5-Metric Smoke Eval** (`eval_pusht_unified.py`, 4 episodes) to verify all 5 metrics (`success_rate`, `coverage_pct`, `steps_to_success`, `inference_time_ms`, `returned_reward_history`).
+6. *(Optional)* Set `RUN_FULL_EVAL=1` in the final cell to run the full **5 seeds x 50 episodes** `PushT_CEM` baseline on 2xT4.
 
-**Cấu hình Kaggle Notebook khuyến nghị:**
-- **Accelerator:** `GPU T4 x2` (hoặc `GPU T4 x1`)
+**Recommended Kaggle Notebook Configuration:**
+- **Accelerator:** `GPU T4 x2` (or `GPU T4 x1`)
 - **Internet:** `ON`
 - **Persistence:** `Files only`"""
 

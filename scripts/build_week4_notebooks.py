@@ -312,7 +312,7 @@ def _wrap_notebook(cells: list[dict]) -> dict:
 def _build_core_notebook(encoded_json: str) -> dict:
     intro_md = """# Group G23 — Week 4 Core: 5-Seed `PushT_AC (is_dist + imag H=3)` Paired Evaluation
 
-Hoàn thiện **4 seeds còn lại (`s1..s4`)** cho Core `PushT_AC (is_dist, H_imag=3)` ghép cặp 50 episodes với `results/week1/cjepa_cem_pusht_l2_s{0..4}.json`, sau đó tổng hợp đủ **5 seeds (`s0` từ Week 3 + `s1..s4`)** với `rliable`-style IQM + 95% bootstrap CI."""
+Complete the **remaining 4 seeds (`s1..s4`)** for Core `PushT_AC (is_dist, H_imag=3)` with 50-episode paired evaluation against `results/week1/cjepa_cem_pusht_l2_s{0..4}.json`, then aggregate all **5 seeds (`s0` from Week 3 + `s1..s4`)** with `rliable`-style IQM + 95% bootstrap CI."""
 
     cell5_run = """%%bash
 # Cell 5: Run Week 4 Core (seeds 1..4 in 2 waves across 2xT4, NO DDP)
@@ -427,9 +427,9 @@ if ac_sum_json.is_file() and cem_sum_json.is_file():
 def _build_ablations_notebook(encoded_json: str) -> dict:
     intro_md = """# Group G23 — Week 4 Ablations: `uniform_dist` (5 Seeds) & Offline `H=0`
 
-Chạy bảng ablation trên Kaggle 2×T4:
-- **Ablation 1 (Reward):** `PushT_AC (uniform_dist + imag H=3)` trên 5 seeds (`s0..s4`).
-- **Ablation 2 (Rollout):** `PushT_AC (is_dist offline H=0)` các seeds còn lại (`s1..s2`) và `uniform_dist offline H=0` (`s0..s2`, Wave 5 có bảo vệ `MAX_SESSION_HOURS=8.5`)."""
+Run the ablation matrix on Kaggle 2xT4:
+- **Ablation 1 (Reward):** `PushT_AC (uniform_dist + imag H=3)` across 5 seeds (`s0..s4`).
+- **Ablation 2 (Rollout):** Remaining seeds of `PushT_AC (is_dist offline H=0)` (`s1..s2`) and `uniform_dist offline H=0` (`s0..s2`, Wave 5 guarded by `MAX_SESSION_HOURS=8.5`)."""
 
     cell5_run = """%%bash
 # Cell 5: Run Week 4 Ablations (up to 5 waves across 2xT4, NO DDP, Wave 5 time-guarded)

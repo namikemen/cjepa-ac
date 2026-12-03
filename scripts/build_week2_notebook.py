@@ -62,11 +62,11 @@ def build_notebook() -> dict:
 
     cell0_md = """# Group G23 — Week 2 (Gate W2): Latent Reward $r_{\\text{IS-dist}}$, GPU Hungarian & Offline HER Buffer
 
-Thực hiện kiểm định và chẩn đoán toàn diện Tuần 2 trên Kaggle GPU T4:
-1. Gắn `ikenote/cjepa-pusht-core` + output staged slots từ `ikenote/cjepa-g23-stage-slots`.
-2. Cài `cjepa` + pinned deps (`stable-pretraining@92b5841`, `stable-worldmodel@221ac82`, `nerv@v0.1.0`, `transformers==4.49.0`).
-3. Chạy trọn vẹn Unit Tests (bao gồm PyTorch CUDA `fp16` + SciPy equivalence + anti-leak).
-4. Chạy `diagnostics/diagnose_latent_reward.py` → xuất `week2_diagnostics.json`, `week2_correlation_table.md`, `ws_slot_masks_viz.png`, `slots_manifest.json`."""
+Run comprehensive Week 2 verification and diagnostics on Kaggle GPU T4:
+1. Attach `ikenote/cjepa-pusht-core` + staged slots output from `ikenote/cjepa-g23-stage-slots`.
+2. Install `cjepa` + pinned deps (`stable-pretraining@92b5841`, `stable-worldmodel@221ac82`, `nerv@v0.1.0`, `transformers==4.49.0`).
+3. Run the full Unit Test suite (including PyTorch CUDA `fp16` + SciPy equivalence + anti-leak checks).
+4. Run `diagnostics/diagnose_latent_reward.py` to export `week2_diagnostics.json`, `week2_correlation_table.md`, `ws_slot_masks_viz.png`, and `slots_manifest.json`."""
 
     cell1_hw = """# Cell 1: Hardware/GPU & /kaggle/input mount check
 import os, subprocess, torch

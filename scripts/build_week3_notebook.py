@@ -74,12 +74,12 @@ def build_notebook() -> dict:
 
     cell0_md = """# Group G23 — Week 3 (Gate W3): Closed-Loop `PushT_AC` Training & Paired Evaluation
 
-Triển khai và kiểm định **PushT_AC** (Set-Attention Actor-Critic + TD3+BC + $r_{\\text{IS-dist}}$ + C-JEPA short-horizon imagination) trên Kaggle GPU T4:
-1. Gắn `ikenote/cjepa-pusht-core` + staged slots `ikenote/cjepa-g23-stage-slots`.
-2. Cài `cjepa` + pinned deps (`stable-pretraining@92b5841`, `stable-worldmodel@221ac82`, `nerv@v0.1.0`, `transformers==4.49.0`).
-3. Chạy trọn vẹn Unit Tests trên CUDA (bao gồm `test_week3_pusht_ac.py`).
-4. Smoke-test huấn luyện + auto-resume + `eval_pusht_unified.py --method ac`.
-5. Chạy Gate W3 Seed 0 (`100k` steps): `PushT_AC (is_dist + imag H=3)` vs. `PushT_AC (is_dist offline H=0)` và đối chiếu ghép cặp 50 episodes với `PushT_CEM` Seed 0."""
+Implement and validate **PushT_AC** (Set-Attention Actor-Critic + TD3+BC + $r_{\\text{IS-dist}}$ + C-JEPA short-horizon imagination) on Kaggle GPU T4:
+1. Attach `ikenote/cjepa-pusht-core` + staged slots `ikenote/cjepa-g23-stage-slots`.
+2. Install `cjepa` + pinned deps (`stable-pretraining@92b5841`, `stable-worldmodel@221ac82`, `nerv@v0.1.0`, `transformers==4.49.0`).
+3. Run full Unit Tests on CUDA (including `test_week3_pusht_ac.py`).
+4. Smoke-test training + auto-resume + `eval_pusht_unified.py --method ac`.
+5. Run Gate W3 Seed 0 (`100k` steps): `PushT_AC (is_dist + imag H=3)` vs. `PushT_AC (is_dist offline H=0)` with paired 50-episode evaluation against `PushT_CEM` Seed 0."""
 
     cell1_hw = """# Cell 1: Hardware/GPU & /kaggle/input mount check
 import os, subprocess, torch

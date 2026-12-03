@@ -62,11 +62,11 @@ def build_notebook() -> dict:
 
     cell0_md = """# Group G23 — Render Push-T Rollout Videos (`PushT_AC` vs. `PushT_CEM`, CPU-Only)
 
-Notebook chạy **CPU-only** (không tốn GPU quota) để quay và hiển thị video `.gif` / `.mp4` cách agent giải bài toán Push-T:
-1. Gắn `ikenote/cjepa-pusht-core` + `ikenote/cjepa-g23-week-1` (paired videos) + `ikenote/cjepa-g23-week-3` (`PushT_AC` `best.pt`).
-2. Render **`PushT_AC`** trên các episode ghép cặp từ Week 1 (mặc định 3 episodes: `0 1 2`).
-3. Tùy chọn render thêm **`PushT_CEM`** trên cùng episode để đối chiếu trực tiếp (`RENDER_CEM=True`).
-4. Hiển thị trực tiếp các `.gif` ngay dưới cell cuối cùng và lưu file vào `/kaggle/working/videos/`."""
+This notebook runs **CPU-only** (zero GPU quota) to record and display `.gif` / `.mp4` rollout videos on Push-T:
+1. Attach `ikenote/cjepa-pusht-core` + `ikenote/cjepa-g23-week-1` (paired videos) + `ikenote/cjepa-g23-week-3` (`PushT_AC` `best.pt`).
+2. Render **`PushT_AC`** on paired episodes from Week 1 (default: 3 episodes `0 1 2`).
+3. Optionally render **`PushT_CEM`** on the same episodes for direct visual comparison (`RENDER_CEM=True`).
+4. Display the rendered `.gif` files directly below the final cell and save outputs to `/kaggle/working/videos/`."""
 
     cell1_unpack = f"""import base64
 import json
@@ -195,20 +195,20 @@ CJEPA_DIR = Path("/tmp/cjepa")
 VIDEO_DIR = Path("/kaggle/working/videos")
 PAIRED_JSON = WORK_ROOT / "results/week1/cjepa_cem_pusht_l2_s0.json"
 
-# Tìm checkpoint PushT_AC best.pt từ ikenote/cjepa-g23-week-3 (ưu tiên is_dist + imag H=3)
+# Find PushT_AC best.pt checkpoint from ikenote/cjepa-g23-week-3 (prefer is_dist + imag H=3)
 candidates = sorted(glob.glob("/kaggle/input/**/cjepa_ac_pusht_isdist_s0/best.pt", recursive=True))
 if not candidates:
     candidates = sorted(glob.glob("/kaggle/input/**/best.pt", recursive=True))
-assert candidates, "Không tìm thấy checkpoint best.pt trong /kaggle/input! Hãy kiểm tra đã gắn kernel ikenote/cjepa-g23-week-3."
+assert candidates, "Checkpoint best.pt not found in /kaggle/input! Make sure kernel ikenote/cjepa-g23-week-3 is attached."
 
 AC_CKPT = candidates[0]
 print("Using PushT_AC checkpoint:", AC_CKPT)
 
-# Các vị trí episode trong paired eval muốn quay (0, 1, 2 = 3 episode đầu tiên)
+# Episode indices in paired eval to record (0, 1, 2 = first 3 episodes)
 EPISODE_POSITIONS = ["0", "1", "2"]
 FPS = "6"
 
-# 1) Render PushT_AC (nhanh trên CPU: vài phút cho 3 episodes)
+# 1) Render PushT_AC (fast on CPU: a few minutes for 3 episodes)
 cmd_ac = [
     "python", str(WORK_ROOT / "diagnostics/record_pusht_rollout.py"),
     "--method", "ac",
@@ -226,7 +226,7 @@ cmd_ac = [
 print("Running PushT_AC rollout...")
 subprocess.run(cmd_ac, check=True)
 
-# 2) Tùy chọn: bật True nếu muốn quay thêm PushT_CEM trên CPU để so sánh (chậm hơn, ~5-10 phút/ep)
+# 2) Optional: set True to also render PushT_CEM on CPU for comparison (slower, ~5-10 min/ep)
 RENDER_CEM = False
 if RENDER_CEM:
     cmd_cem = [

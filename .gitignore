@@ -1,6 +1,7 @@
-# Documentation (excluded per request)
+# Documentation (excluded per request, except README.md)
 docs/
 /*.md
+!README.md
 
 # Archives & OS/IDE/Agent metadata
 *.zip

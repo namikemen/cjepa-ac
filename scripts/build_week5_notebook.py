@@ -282,15 +282,15 @@ def build_notebook() -> dict:
 
     cell0_md = """# Group G23 — Week 5 Deep GPU Diagnostics & Control Frequency Ablation
 
-Notebook tự động chạy toàn bộ phân tích sâu Tuần 5 trên Kaggle **2× Tesla T4 (no DDP)**:
-1. Kiểm tra đủ **10 `best.pt` checkpoints** (`isdist s0..s4`, `uniform s0..s4`), `val/slots.npy`, và `48/48` paired eval videos.
-2. Chạy `diagnostics/diagnose_week5_rollouts.py --mode all`:
-   - `temporal_ws`: chuỗi thời gian $w_s(t)$ + mặt nạ VideoSAUR (`fig6_temporal_ws_masks`).
-   - `compare_rollouts`: đối chiếu đồng bộ 3 phương pháp `CEM` vs `AC r_IS` vs `AC uniform` (`fig7` + 4 video 4-panel `.gif/.mp4`).
-   - `imag_audit`: kiểm toán sai số rollout của C-JEPA qua $h=1..5$ trên 21 tập `val` (`fig8_imagination_error_and_ws_shift`).
-   - `latency`: đo micro-benchmark CUDA-synced từng thành phần trên Tesla T4.
-3. Chạy ablation tần số điều khiển closed-loop **`exec_steps ∈ {2, 5}`** trên 5 seeds × 2 rewards (song song 2×T4).
-4. Xuất toàn bộ bảng & 9 biểu đồ `fig1..fig9` (300 DPI `.png` + `.pdf`) vào `/kaggle/working/week5_outputs/`."""
+This notebook automatically runs the full Week 5 deep diagnostics on Kaggle **2x Tesla T4 (no DDP)**:
+1. Verify all **10 `best.pt` checkpoints** (`isdist s0..s4`, `uniform s0..s4`), `val/slots.npy`, and `48/48` paired eval videos.
+2. Run `diagnostics/diagnose_week5_rollouts.py --mode all`:
+   - `temporal_ws`: temporal $w_s(t)$ traces + VideoSAUR slot masks (`fig6_temporal_ws_masks`).
+   - `compare_rollouts`: synchronized 3-way comparison `CEM` vs `AC r_IS` vs `AC uniform` (`fig7` + four 4-panel `.gif/.mp4` videos).
+   - `imag_audit`: C-JEPA imagination rollout error audit across $h=1..5$ on 21 `val` episodes (`fig8_imagination_error_and_ws_shift`).
+   - `latency`: CUDA-synced component-level latency micro-benchmark on Tesla T4.
+3. Run closed-loop control frequency ablation **`exec_steps ∈ {2, 5}`** across 5 seeds x 2 rewards (parallel 2xT4).
+4. Export all tables & 9 publication figures `fig1..fig9` (300 DPI `.png` + `.pdf`) to `/kaggle/working/week5_outputs/`."""
 
     cell1_hw = """# Cell 1: Hardware/GPU & 5-source input mount verification (fail-fast)
 import glob, os, subprocess, torch
