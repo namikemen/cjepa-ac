@@ -1,0 +1,23 @@
+{
+  "id": "ikenote/cjepa-g23-week-5-diagnostics",
+  "title": "CJEPA G23 Week 5 Diagnostics",
+  "code_file": "cjepa-g23-week-5-diagnostics.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "ikenote/cjepa-pusht-core"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [
+    "ikenote/cjepa-g23-stage-slots",
+    "ikenote/cjepa-g23-week-1",
+    "ikenote/cjepa-g23-week-3",
+    "ikenote/cjepa-g23-week-4-core",
+    "ikenote/cjepa-g23-week-4-ablations"
+  ],
+  "model_sources": []
+}

@@ -1,0 +1,5 @@
+run_name,method,policy,reward_tag,seed,num_episodes,success_rate,coverage_final_mean,coverage_max_mean,steps_to_success_mean_solved,steps_to_success_mean_capped,inference_per_env_step_ms,inference_per_decision_ms,env_return_mean,latent_return_mean,total_eval_wall_time_sec
+cjepa_ac_pusht_isdist_smoke_s0,ac,pusht_videosaur_1_epoch_30,isdist_smoke,0,4,0.0000,42.0242,59.3262,,50.0000,5.7560,23.0240,-5056.2984,-157.5007,9.34
+cjepa_ac_pusht_isdist_smoke_s0_cli_eval,ac,pusht_videosaur_1_epoch_30,isdist_smoke_eval,0,4,0.0000,41.6127,59.2168,,50.0000,8.1602,32.6409,-5064.3621,-157.4440,9.91
+cjepa_ac_pusht_isdist_offline_s0,ac,pusht_videosaur_1_epoch_30,isdist_offline,0,50,50.0000,43.3213,78.4407,12.4800,31.2400,6.2973,25.1892,-11780.6841,-159.9609,135.90
+cjepa_ac_pusht_isdist_s0,ac,pusht_videosaur_1_epoch_30,isdist,0,50,70.0000,69.2515,80.3487,15.8000,26.0600,5.7894,23.1576,-10261.9915,-143.6374,122.33

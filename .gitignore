@@ -1,0 +1,18 @@
+# Documentation (excluded per request)
+docs/
+/*.md
+
+# Archives & OS/IDE/Agent metadata
+*.zip
+.DS_Store
+.agents/
+.gemini/
+.vscode/
+.idea/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/

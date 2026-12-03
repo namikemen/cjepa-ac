@@ -1,0 +1,44 @@
+[
+  {
+    "roll_idx": 0,
+    "episode_idx": 3,
+    "start_step": 54,
+    "solved": true,
+    "steps_to_success": 24,
+    "final_coverage_pct": 68.23,
+    "max_coverage_pct": 76.02,
+    "latent_return": -108.24,
+    "files": [
+      "/kaggle/working/videos/ac/pusht_ac_isdist_s0_idx0_ep3_t54.gif",
+      "/kaggle/working/videos/ac/pusht_ac_isdist_s0_idx0_ep3_t54.mp4"
+    ]
+  },
+  {
+    "roll_idx": 1,
+    "episode_idx": 1,
+    "start_step": 32,
+    "solved": true,
+    "steps_to_success": 18,
+    "final_coverage_pct": 88.76,
+    "max_coverage_pct": 88.76,
+    "latent_return": -88.485,
+    "files": [
+      "/kaggle/working/videos/ac/pusht_ac_isdist_s0_idx1_ep1_t32.gif",
+      "/kaggle/working/videos/ac/pusht_ac_isdist_s0_idx1_ep1_t32.mp4"
+    ]
+  },
+  {
+    "roll_idx": 2,
+    "episode_idx": 41,
+    "start_step": 23,
+    "solved": true,
+    "steps_to_success": 4,
+    "final_coverage_pct": 92.05,
+    "max_coverage_pct": 92.05,
+    "latent_return": -220.989,
+    "files": [
+      "/kaggle/working/videos/ac/pusht_ac_isdist_s0_idx2_ep41_t23.gif",
+      "/kaggle/working/videos/ac/pusht_ac_isdist_s0_idx2_ep41_t23.mp4"
+    ]
+  }
+]

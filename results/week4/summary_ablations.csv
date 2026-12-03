@@ -1,0 +1,11 @@
+run_name,method,policy,reward_tag,seed,num_episodes,success_rate,coverage_final_mean,coverage_max_mean,steps_to_success_mean_solved,steps_to_success_mean_capped,inference_per_env_step_ms,inference_per_decision_ms,env_return_mean,latent_return_mean,total_eval_wall_time_sec
+cjepa_ac_pusht_uniform_s0,ac,pusht_videosaur_1_epoch_30,uniform,0,50,84.0000,77.7119,84.7556,14.1429,19.8800,6.3524,25.4098,-7975.2467,-115.7137,136.01
+cjepa_ac_pusht_uniform_s1,ac,pusht_videosaur_1_epoch_30,uniform,1,50,76.0000,75.1709,87.9307,21.4737,28.3200,6.5080,26.0322,-7286.6717,-113.4220,134.50
+cjepa_ac_pusht_uniform_s3,ac,pusht_videosaur_1_epoch_30,uniform,3,50,78.0000,74.9749,85.0652,17.7179,24.8200,6.8953,27.5810,-7140.6724,-108.8232,151.22
+cjepa_ac_pusht_uniform_s2,ac,pusht_videosaur_1_epoch_30,uniform,2,50,70.0000,69.8782,76.9659,15.6000,25.9200,5.9075,23.6300,-8438.1768,-127.7770,127.00
+cjepa_ac_pusht_isdist_offline_s1,ac,pusht_videosaur_1_epoch_30,isdist_offline,1,50,70.0000,72.7400,80.4155,16.8857,26.8200,7.1182,28.4726,-7081.1543,-122.8519,155.45
+cjepa_ac_pusht_uniform_s4,ac,pusht_videosaur_1_epoch_30,uniform,4,50,66.0000,76.7566,83.9661,15.7879,27.4200,5.7912,23.1646,-8092.1354,-122.4279,129.28
+cjepa_ac_pusht_uniform_offline_s0,ac,pusht_videosaur_1_epoch_30,uniform_offline,0,50,60.0000,53.4192,81.5615,13.4000,28.0400,6.9707,27.8829,-10574.8325,-148.9088,148.96
+cjepa_ac_pusht_isdist_offline_s2,ac,pusht_videosaur_1_epoch_30,isdist_offline,2,50,44.0000,41.3674,71.4803,10.7727,32.7400,5.8552,23.4206,-8901.4944,-165.9687,132.46
+cjepa_ac_pusht_uniform_offline_s1,ac,pusht_videosaur_1_epoch_30,uniform_offline,1,50,42.0000,53.6261,78.5018,13.4762,34.6600,6.6678,26.6710,-9144.4225,-165.6749,139.25
+cjepa_ac_pusht_uniform_offline_s2,ac,pusht_videosaur_1_epoch_30,uniform_offline,2,50,48.0000,46.3063,74.2659,12.2083,31.8600,6.8015,27.2060,-8897.1159,-182.3295,140.36

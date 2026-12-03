@@ -1,0 +1,324 @@
+[{"stream_name":"stderr","time":10.197873848,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.197947655,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.19795597,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.197961266,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.993686314,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.993779786,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.993787869,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.993792208,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":12.60514001,"data":"Unpacked 13 files to /tmp/project\n"}
+,{"stream_name":"stdout","time":125.616143736,"data":"[1/4] Installing system deps...\n"}
+,{"stream_name":"stdout","time":125.616184736,"data":"[2/4] Cloning galilai-group/cjepa...\n"}
+,{"stream_name":"stdout","time":125.616189708,"data":"[3/4] Installing Python dependencies...\n"}
+,{"stream_name":"stdout","time":125.616193376,"data":"Obtaining file:///tmp/cjepa/src/third_party/stable-pretraining\n"}
+,{"stream_name":"stdout","time":125.616197098,"data":"  Checking if build backend supports build_editable: started\n"}
+,{"stream_name":"stdout","time":125.616200705,"data":"  Checking if build backend supports build_editable: finished with status 'done'\n"}
+,{"stream_name":"stdout","time":125.616205107,"data":"  Preparing editable metadata (pyproject.toml): started\n"}
+,{"stream_name":"stdout","time":125.616208579,"data":"  Preparing editable metadata (pyproject.toml): finished with status 'done'\n"}
+,{"stream_name":"stdout","time":125.616212041,"data":"Building wheels for collected packages: stable-pretraining\n"}
+,{"stream_name":"stdout","time":125.616215529,"data":"  Building editable for stable-pretraining (pyproject.toml): started\n"}
+,{"stream_name":"stdout","time":125.616219069,"data":"  Building editable for stable-pretraining (pyproject.toml): finished with status 'done'\n"}
+,{"stream_name":"stdout","time":125.616222757,"data":"  Created wheel for stable-pretraining: filename=stable_pretraining-0.1.0-0.editable-py3-none-any.whl size=11279 sha256=88594863d9316be08a72aa9f48226dbe89412d6079e38e88717a3f8b9c0077e0\n"}
+,{"stream_name":"stdout","time":125.616226499,"data":"  Stored in directory: /tmp/pip-ephem-wheel-cache-3_jgi_3p/wheels/c0/77/cf/b62a4c6cc4f3006ee78fc18f8f2d36f5d56b2c8bd7ec924fe7\n"}
+,{"stream_name":"stdout","time":125.616230109,"data":"Successfully built stable-pretraining\n"}
+,{"stream_name":"stdout","time":125.616233487,"data":"Installing collected packages: stable-pretraining\n"}
+,{"stream_name":"stdout","time":125.616236962,"data":"Successfully installed stable-pretraining-0.1.0\n"}
+,{"stream_name":"stdout","time":125.616240333,"data":"Obtaining file:///tmp/cjepa/src/third_party/stable-worldmodel\n"}
+,{"stream_name":"stdout","time":125.616243768,"data":"  Checking if build backend supports build_editable: started\n"}
+,{"stream_name":"stdout","time":125.616247163,"data":"  Checking if build backend supports build_editable: finished with status 'done'\n"}
+,{"stream_name":"stdout","time":125.616250638,"data":"  Preparing editable metadata (pyproject.toml): started\n"}
+,{"stream_name":"stdout","time":125.616254049,"data":"  Preparing editable metadata (pyproject.toml): finished with status 'done'\n"}
+,{"stream_name":"stdout","time":125.61626946,"data":"Building wheels for collected packages: stable-worldmodel\n"}
+,{"stream_name":"stdout","time":125.616272555,"data":"  Building editable for stable-worldmodel (pyproject.toml): started\n"}
+,{"stream_name":"stdout","time":125.616275396,"data":"  Building editable for stable-worldmodel (pyproject.toml): finished with status 'done'\n"}
+,{"stream_name":"stdout","time":125.616278335,"data":"  Created wheel for stable-worldmodel: filename=stable_worldmodel-0.0.1b1-0.editable-py3-none-any.whl size=5517 sha256=b30cd7b014af529064114688748aeafec55b700f470b302c113d62f887fff24c\n"}
+,{"stream_name":"stdout","time":125.616281304,"data":"  Stored in directory: /tmp/pip-ephem-wheel-cache-sasjy0ss/wheels/ab/ff/cd/6cb561ddb38f183a61569fcaf39300f1b66f9289919f05e2a9\n"}
+,{"stream_name":"stdout","time":125.616284456,"data":"Successfully built stable-worldmodel\n"}
+,{"stream_name":"stdout","time":125.616289004,"data":"Installing collected packages: stable-worldmodel\n"}
+,{"stream_name":"stdout","time":125.616291974,"data":"Successfully installed stable-worldmodel-0.0.1b1\n"}
+,{"stream_name":"stdout","time":125.616294694,"data":"[4/4] Staging cjepa-pusht-core \u0026 merging Week 1 paired eval videos into /tmp/swm_cache...\n"}
+,{"stream_name":"stdout","time":125.616297868,"data":"Available .mp4 videos in cache: 447\n"}
+,{"stream_name":"stderr","time":125.618038368,"data":"W: Skipping acquire of configured file 'main/source/Sources' as repository 'https://r2u.stat.illinois.edu/ubuntu noble InRelease' does not seem to provide it (sources.list entry misspelt?)\n"}
+,{"stream_name":"stderr","time":125.618063328,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":125.618068688,"data":"torch 2.11.0+cpu requires setuptools\u003c82, but you have setuptools 84.2.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":125.618073376,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":125.618078075,"data":"gradio-client 2.7.2 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":125.618089139,"data":"gradio 6.30.0 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":125.618092794,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":125.618095773,"data":"diffusers 0.42.0 requires huggingface-hub\u003c3.0,\u003e=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":125.618098701,"data":"  /usr/local/lib/python3.13/dist-packages/setuptools/config/_apply_pyprojecttoml.py:82: BuildBackendWarning: `project.license` as a TOML table is deprecated\n"}
+,{"stream_name":"stderr","time":125.618101836,"data":"  !!\n"}
+,{"stream_name":"stderr","time":125.618105044,"data":"  \n"}
+,{"stream_name":"stderr","time":125.618107877,"data":"          ********************************************************************************\n"}
+,{"stream_name":"stderr","time":125.618110806,"data":"          Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools\u003e=77.0.0).\n"}
+,{"stream_name":"stderr","time":125.618114091,"data":"  \n"}
+,{"stream_name":"stderr","time":125.618124401,"data":"          By 2027-Feb-18, you need to update your project and remove deprecated calls\n"}
+,{"stream_name":"stderr","time":125.618127425,"data":"          or your builds will no longer be supported.\n"}
+,{"stream_name":"stderr","time":125.618130133,"data":"  \n"}
+,{"stream_name":"stderr","time":125.618132773,"data":"          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.\n"}
+,{"stream_name":"stderr","time":125.618135628,"data":"          ********************************************************************************\n"}
+,{"stream_name":"stderr","time":125.618138634,"data":"  \n"}
+,{"stream_name":"stderr","time":125.618141209,"data":"  !!\n"}
+,{"stream_name":"stderr","time":125.6181438,"data":"    corresp(dist, value, root_dir)\n"}
+,{"stream_name":"stderr","time":125.6181465,"data":"  /usr/local/lib/python3.13/dist-packages/setuptools/config/_apply_pyprojecttoml.py:82: BuildBackendWarning: `project.license` as a TOML table is deprecated\n"}
+,{"stream_name":"stderr","time":125.618150694,"data":"  !!\n"}
+,{"stream_name":"stderr","time":125.618153393,"data":"  \n"}
+,{"stream_name":"stderr","time":125.618155954,"data":"          ********************************************************************************\n"}
+,{"stream_name":"stderr","time":125.618158789,"data":"          Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools\u003e=77.0.0).\n"}
+,{"stream_name":"stderr","time":125.618161995,"data":"  \n"}
+,{"stream_name":"stderr","time":125.618164559,"data":"          By 2027-Feb-18, you need to update your project and remove deprecated calls\n"}
+,{"stream_name":"stderr","time":125.618167291,"data":"          or your builds will no longer be supported.\n"}
+,{"stream_name":"stderr","time":125.618169999,"data":"  \n"}
+,{"stream_name":"stderr","time":125.618172581,"data":"          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.\n"}
+,{"stream_name":"stderr","time":125.618175364,"data":"          ********************************************************************************\n"}
+,{"stream_name":"stderr","time":125.618178148,"data":"  \n"}
+,{"stream_name":"stderr","time":125.618180707,"data":"  !!\n"}
+,{"stream_name":"stderr","time":125.618183253,"data":"    corresp(dist, value, root_dir)\n"}
+,{"stream_name":"stderr","time":125.618185959,"data":"  /usr/local/lib/python3.13/dist-packages/setuptools/command/editable_wheel.py:352: BuildBackendWarning: Editable installation.\n"}
+,{"stream_name":"stderr","time":125.618188786,"data":"  !!\n"}
+,{"stream_name":"stderr","time":125.618191365,"data":"  \n"}
+,{"stream_name":"stderr","time":125.618193905,"data":"          ********************************************************************************\n"}
+,{"stream_name":"stderr","time":125.618196642,"data":"          Please be careful with folders in your working directory with the same\n"}
+,{"stream_name":"stderr","time":125.618199351,"data":"          name as your package as they may take precedence during imports.\n"}
+,{"stream_name":"stderr","time":125.618202068,"data":"          ********************************************************************************\n"}
+,{"stream_name":"stderr","time":125.61820479,"data":"  \n"}
+,{"stream_name":"stderr","time":125.618207355,"data":"  !!\n"}
+,{"stream_name":"stderr","time":125.618209912,"data":"    with strategy, WheelFile(wheel_path, \"w\") as wheel_obj:\n"}
+,{"stream_name":"stderr","time":125.618212788,"data":"  /usr/local/lib/python3.13/dist-packages/setuptools/config/_apply_pyprojecttoml.py:82: BuildBackendWarning: `project.license` as a TOML table is deprecated\n"}
+,{"stream_name":"stderr","time":125.618218513,"data":"  !!\n"}
+,{"stream_name":"stderr","time":125.618221196,"data":"  \n"}
+,{"stream_name":"stderr","time":125.618223743,"data":"          ********************************************************************************\n"}
+,{"stream_name":"stderr","time":125.61822656,"data":"          Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools\u003e=77.0.0).\n"}
+,{"stream_name":"stderr","time":125.618229567,"data":"  \n"}
+,{"stream_name":"stderr","time":125.618232109,"data":"          By 2027-Feb-18, you need to update your project and remove deprecated calls\n"}
+,{"stream_name":"stderr","time":125.618234858,"data":"          or your builds will no longer be supported.\n"}
+,{"stream_name":"stderr","time":125.618237547,"data":"  \n"}
+,{"stream_name":"stderr","time":125.618240146,"data":"          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.\n"}
+,{"stream_name":"stderr","time":125.618243076,"data":"          ********************************************************************************\n"}
+,{"stream_name":"stderr","time":125.618245813,"data":"  \n"}
+,{"stream_name":"stderr","time":125.618248465,"data":"  !!\n"}
+,{"stream_name":"stderr","time":125.618251264,"data":"    corresp(dist, value, root_dir)\n"}
+,{"stream_name":"stderr","time":125.618254359,"data":"  /usr/local/lib/python3.13/dist-packages/setuptools/config/_apply_pyprojecttoml.py:82: BuildBackendWarning: `project.license` as a TOML table is deprecated\n"}
+,{"stream_name":"stderr","time":125.61825730300001,"data":"  !!\n"}
+,{"stream_name":"stderr","time":125.618259858,"data":"  \n"}
+,{"stream_name":"stderr","time":125.618262388,"data":"          ********************************************************************************\n"}
+,{"stream_name":"stderr","time":125.618265121,"data":"          Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools\u003e=77.0.0).\n"}
+,{"stream_name":"stderr","time":125.618268165,"data":"  \n"}
+,{"stream_name":"stderr","time":125.61827069899999,"data":"          By 2027-Feb-18, you need to update your project and remove deprecated calls\n"}
+,{"stream_name":"stderr","time":125.618273434,"data":"          or your builds will no longer be supported.\n"}
+,{"stream_name":"stderr","time":125.618276133,"data":"  \n"}
+,{"stream_name":"stderr","time":125.618278705,"data":"          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.\n"}
+,{"stream_name":"stderr","time":125.618281488,"data":"          ********************************************************************************\n"}
+,{"stream_name":"stderr","time":125.618284306,"data":"  \n"}
+,{"stream_name":"stderr","time":125.61828692,"data":"  !!\n"}
+,{"stream_name":"stderr","time":125.618289467,"data":"    corresp(dist, value, root_dir)\n"}
+,{"stream_name":"stderr","time":125.618292142,"data":"  /usr/local/lib/python3.13/dist-packages/setuptools/command/editable_wheel.py:352: BuildBackendWarning: Editable installation.\n"}
+,{"stream_name":"stderr","time":125.618294979,"data":"  !!\n"}
+,{"stream_name":"stderr","time":125.618297535,"data":"  \n"}
+,{"stream_name":"stderr","time":125.618300065,"data":"          ********************************************************************************\n"}
+,{"stream_name":"stderr","time":125.618302798,"data":"          Please be careful with folders in your working directory with the same\n"}
+,{"stream_name":"stderr","time":125.618307815,"data":"          name as your package as they may take precedence during imports.\n"}
+,{"stream_name":"stderr","time":125.618310721,"data":"          ********************************************************************************\n"}
+,{"stream_name":"stderr","time":125.61831394,"data":"  \n"}
+,{"stream_name":"stderr","time":125.618317593,"data":"  !!\n"}
+,{"stream_name":"stderr","time":125.618321027,"data":"    with strategy, WheelFile(wheel_path, \"w\") as wheel_obj:\n"}
+,{"stream_name":"stderr","time":125.618324861,"data":"\n"}
+,{"stream_name":"stderr","time":125.618328352,"data":"W: Skipping acquire of configured file 'main/source/Sources' as repository 'https://r2u.stat.illinois.edu/ubuntu noble InRelease' does not seem to provide it (sources.list entry misspelt?)\n"}
+,{"stream_name":"stderr","time":125.618332835,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":125.61833701,"data":"torch 2.11.0+cpu requires setuptools\u003c82, but you have setuptools 84.2.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":125.618339835,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":125.61834319,"data":"gradio-client 2.7.2 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":125.618346091,"data":"gradio 6.30.0 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":125.618348949,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":125.618351842,"data":"diffusers 0.42.0 requires huggingface-hub\u003c3.0,\u003e=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":125.618354738,"data":"  /usr/local/lib/python3.13/dist-packages/setuptools/config/_apply_pyprojecttoml.py:82: BuildBackendWarning: `project.license` as a TOML table is deprecated\n"}
+,{"stream_name":"stderr","time":125.618357733,"data":"  !!\n"}
+,{"stream_name":"stderr","time":125.618360287,"data":"  \n"}
+,{"stream_name":"stderr","time":125.618362843,"data":"          ********************************************************************************\n"}
+,{"stream_name":"stderr","time":125.618365605,"data":"          Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools\u003e=77.0.0).\n"}
+,{"stream_name":"stderr","time":125.618368641,"data":"  \n"}
+,{"stream_name":"stderr","time":125.618371279,"data":"          By 2027-Feb-18, you need to update your project and remove deprecated calls\n"}
+,{"stream_name":"stderr","time":125.618374019,"data":"          or your builds will no longer be supported.\n"}
+,{"stream_name":"stderr","time":125.618376691,"data":"  \n"}
+,{"stream_name":"stderr","time":125.61837924700001,"data":"          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.\n"}
+,{"stream_name":"stderr","time":125.618382034,"data":"          ********************************************************************************\n"}
+,{"stream_name":"stderr","time":125.618384788,"data":"  \n"}
+,{"stream_name":"stderr","time":125.618387345,"data":"  !!\n"}
+,{"stream_name":"stderr","time":125.618405637,"data":"    corresp(dist, value, root_dir)\n"}
+,{"stream_name":"stderr","time":125.618408773,"data":"  /usr/local/lib/python3.13/dist-packages/setuptools/config/_apply_pyprojecttoml.py:82: BuildBackendWarning: `project.license` as a TOML table is deprecated\n"}
+,{"stream_name":"stderr","time":125.618411715,"data":"  !!\n"}
+,{"stream_name":"stderr","time":125.618414284,"data":"  \n"}
+,{"stream_name":"stderr","time":125.61841692,"data":"          ********************************************************************************\n"}
+,{"stream_name":"stderr","time":125.618419976,"data":"          Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools\u003e=77.0.0).\n"}
+,{"stream_name":"stderr","time":125.618422951,"data":"  \n"}
+,{"stream_name":"stderr","time":125.618428919,"data":"          By 2027-Feb-18, you need to update your project and remove deprecated calls\n"}
+,{"stream_name":"stderr","time":125.618431805,"data":"          or your builds will no longer be supported.\n"}
+,{"stream_name":"stderr","time":125.618434542,"data":"  \n"}
+,{"stream_name":"stderr","time":125.618437168,"data":"          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.\n"}
+,{"stream_name":"stderr","time":125.618440294,"data":"          ********************************************************************************\n"}
+,{"stream_name":"stderr","time":125.618443088,"data":"  \n"}
+,{"stream_name":"stderr","time":125.61844573,"data":"  !!\n"}
+,{"stream_name":"stderr","time":125.61844828,"data":"    corresp(dist, value, root_dir)\n"}
+,{"stream_name":"stderr","time":125.618451288,"data":"  /usr/local/lib/python3.13/dist-packages/setuptools/command/editable_wheel.py:352: BuildBackendWarning: Editable installation.\n"}
+,{"stream_name":"stderr","time":125.618454238,"data":"  !!\n"}
+,{"stream_name":"stderr","time":125.618457109,"data":"  \n"}
+,{"stream_name":"stderr","time":125.618459659,"data":"          ********************************************************************************\n"}
+,{"stream_name":"stderr","time":125.618462419,"data":"          Please be careful with folders in your working directory with the same\n"}
+,{"stream_name":"stderr","time":125.618465142,"data":"          name as your package as they may take precedence during imports.\n"}
+,{"stream_name":"stderr","time":125.61846783,"data":"          ********************************************************************************\n"}
+,{"stream_name":"stderr","time":125.618470559,"data":"  \n"}
+,{"stream_name":"stderr","time":125.61847331,"data":"  !!\n"}
+,{"stream_name":"stderr","time":125.618475974,"data":"    with strategy, WheelFile(wheel_path, \"w\") as wheel_obj:\n"}
+,{"stream_name":"stderr","time":125.618478766,"data":"  /usr/local/lib/python3.13/dist-packages/setuptools/config/_apply_pyprojecttoml.py:82: BuildBackendWarning: `project.license` as a TOML table is deprecated\n"}
+,{"stream_name":"stderr","time":125.618481683,"data":"  !!\n"}
+,{"stream_name":"stderr","time":125.618484316,"data":"  \n"}
+,{"stream_name":"stderr","time":125.618486897,"data":"          ********************************************************************************\n"}
+,{"stream_name":"stderr","time":125.618489645,"data":"          Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools\u003e=77.0.0).\n"}
+,{"stream_name":"stderr","time":125.618492623,"data":"  \n"}
+,{"stream_name":"stderr","time":125.618495162,"data":"          By 2027-Feb-18, you need to update your project and remove deprecated calls\n"}
+,{"stream_name":"stderr","time":125.618500368,"data":"          or your builds will no longer be supported.\n"}
+,{"stream_name":"stderr","time":125.618503156,"data":"  \n"}
+,{"stream_name":"stderr","time":125.618505716,"data":"          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.\n"}
+,{"stream_name":"stderr","time":125.618508487,"data":"          ********************************************************************************\n"}
+,{"stream_name":"stderr","time":125.618511244,"data":"  \n"}
+,{"stream_name":"stderr","time":125.618513815,"data":"  !!\n"}
+,{"stream_name":"stderr","time":125.618516516,"data":"    corresp(dist, value, root_dir)\n"}
+,{"stream_name":"stderr","time":125.618519177,"data":"  /usr/local/lib/python3.13/dist-packages/setuptools/config/_apply_pyprojecttoml.py:82: BuildBackendWarning: `project.license` as a TOML table is deprecated\n"}
+,{"stream_name":"stderr","time":125.618522095,"data":"  !!\n"}
+,{"stream_name":"stderr","time":125.618524648,"data":"  \n"}
+,{"stream_name":"stderr","time":125.618527179,"data":"          ********************************************************************************\n"}
+,{"stream_name":"stderr","time":125.61852997,"data":"          Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools\u003e=77.0.0).\n"}
+,{"stream_name":"stderr","time":125.618532914,"data":"  \n"}
+,{"stream_name":"stderr","time":125.618535469,"data":"          By 2027-Feb-18, you need to update your project and remove deprecated calls\n"}
+,{"stream_name":"stderr","time":125.618538203,"data":"          or your builds will no longer be supported.\n"}
+,{"stream_name":"stderr","time":125.618540879,"data":"  \n"}
+,{"stream_name":"stderr","time":125.618543457,"data":"          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.\n"}
+,{"stream_name":"stderr","time":125.618546522,"data":"          ********************************************************************************\n"}
+,{"stream_name":"stderr","time":125.618549297,"data":"  \n"}
+,{"stream_name":"stderr","time":125.618551869,"data":"  !!\n"}
+,{"stream_name":"stderr","time":125.618554422,"data":"    corresp(dist, value, root_dir)\n"}
+,{"stream_name":"stderr","time":125.618557062,"data":"  /usr/local/lib/python3.13/dist-packages/setuptools/command/editable_wheel.py:352: BuildBackendWarning: Editable installation.\n"}
+,{"stream_name":"stderr","time":125.618559896,"data":"  !!\n"}
+,{"stream_name":"stderr","time":125.618562439,"data":"  \n"}
+,{"stream_name":"stderr","time":125.618564968,"data":"          ********************************************************************************\n"}
+,{"stream_name":"stderr","time":125.618567764,"data":"          Please be careful with folders in your working directory with the same\n"}
+,{"stream_name":"stderr","time":125.618570842,"data":"          name as your package as they may take precedence during imports.\n"}
+,{"stream_name":"stderr","time":125.618573702,"data":"          ********************************************************************************\n"}
+,{"stream_name":"stderr","time":125.618576587,"data":"  \n"}
+,{"stream_name":"stderr","time":125.618579288,"data":"  !!\n"}
+,{"stream_name":"stderr","time":125.618581919,"data":"    with strategy, WheelFile(wheel_path, \"w\") as wheel_obj:\n"}
+,{"stream_name":"stdout","time":133.426886458,"data":"Using PushT_AC checkpoint: /kaggle/input/notebooks/ikenote/cjepa-g23-week-3/checkpoints/week3/cjepa_ac_pusht_isdist_s0/best.pt\n"}
+,{"stream_name":"stdout","time":133.426952467,"data":"Running PushT_AC rollout...\n"}
+,{"stream_name":"stderr","time":159.679325366,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":159.679409751,"data":"I0000 00:00:1796294833.227688    2825 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":159.88665717,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":159.886692518,"data":"I0000 00:00:1796294833.227688    2825 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":159.886700835,"data":"\n"}
+,{"stream_name":"stderr","time":159.886714962,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":159.886719818,"data":"I0000 00:00:1796294833.227688    2825 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":174.911992332,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":174.912037885,"data":"I0000 00:00:1796294848.462374    2825 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":175.11489785,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":175.11497231,"data":"I0000 00:00:1796294848.462374    2825 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":175.114981265,"data":"\n"}
+,{"stream_name":"stderr","time":175.114987067,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":175.11499262,"data":"I0000 00:00:1796294848.462374    2825 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":178.738849682,"data":"10:47:32.288 | WARNING (2825, stable_worldmodel.envs.pusht.env) | The action space sample method is being overridden to improve sampling. This is a temporary fix and will be removed in future versions.\n"}
+,{"stream_name":"stdout","time":178.75149094,"data":"10:47:32.301 | INFO    (2825, stable_worldmodel.world) | 🌍🌍🌍 World swm/PushT-v1 initialized 🌍🌍🌍\n"}
+,{"stream_name":"stdout","time":178.751542517,"data":"10:47:32.302 | INFO    (2825, stable_worldmodel.world) | 🕹️ 🕹️ 🕹️ Action space 🕹️ 🕹️ 🕹️\n"}
+,{"stream_name":"stdout","time":178.751702491,"data":"10:47:32.302 | INFO    (2825, stable_worldmodel.world) | Box(-1.0, 1.0, (1, 2), float32)\n"}
+,{"stream_name":"stdout","time":178.751952204,"data":"10:47:32.302 | INFO    (2825, stable_worldmodel.world) | 👁️ 👁️ 👁️ Observation space 👁️ 👁️ 👁️\n"}
+,{"stream_name":"stdout","time":178.752127566,"data":"10:47:32.302 | INFO    (2825, stable_worldmodel.world) | Dict('proprio': Box(0.0, 512.0, (1, 4), float64), 'state': Box(0.0, [[512.         512.         512.         512.           6.28318531\n"}
+,{"stream_name":"stdout","time":178.752156398,"data":"  512.         512.        ]], (1, 7), float64))\n"}
+,{"stream_name":"stdout","time":178.752271834,"data":"10:47:32.302 | INFO    (2825, stable_worldmodel.world) | ⚗️ ⚗️ ⚗️ Variation space ⚗️ ⚗️ ⚗️\n"}
+,{"stream_name":"stdout","time":178.758694794,"data":"agent:\n"}
+,{"stream_name":"stdout","time":178.758731805,"data":"    angle: Box(-6.283185307179586, 6.283185307179586, (), float64)\n"}
+,{"stream_name":"stdout","time":178.758761795,"data":"    color: Box(0, 255, (3,), uint8)\n"}
+,{"stream_name":"stdout","time":178.758765754,"data":"    scale: Box(20.0, 60.0, (), float32)\n"}
+,{"stream_name":"stdout","time":178.758768795,"data":"    shape: Discrete(8)\n"}
+,{"stream_name":"stdout","time":178.758771613,"data":"    start_position: Box(50.0, 450.0, (2,), float64)\n"}
+,{"stream_name":"stdout","time":178.758774319,"data":"    velocity: Box(0.0, 512.0, (2,), float64)\n"}
+,{"stream_name":"stdout","time":178.758795266,"data":"background:\n"}
+,{"stream_name":"stdout","time":178.758799898,"data":"    color: Box(0, 255, (3,), uint8)\n"}
+,{"stream_name":"stdout","time":178.758804521,"data":"block:\n"}
+,{"stream_name":"stdout","time":178.758809473,"data":"    angle: Box(-6.283185307179586, 6.283185307179586, (), float64)\n"}
+,{"stream_name":"stdout","time":178.758813924,"data":"    color: Box(0, 255, (3,), uint8)\n"}
+,{"stream_name":"stdout","time":178.758818593,"data":"    scale: Box(20.0, 60.0, (), float32)\n"}
+,{"stream_name":"stdout","time":178.758823248,"data":"    shape: Discrete(7, start=1)\n"}
+,{"stream_name":"stdout","time":178.758827269,"data":"    start_position: Box(100.0, 400.0, (2,), float64)\n"}
+,{"stream_name":"stdout","time":178.758831419,"data":"goal:\n"}
+,{"stream_name":"stdout","time":178.758835727,"data":"    angle: Box(-6.283185307179586, 6.283185307179586, (), float64)\n"}
+,{"stream_name":"stdout","time":178.758840007,"data":"    color: Box(0, 255, (3,), uint8)\n"}
+,{"stream_name":"stdout","time":178.758844494,"data":"    position: Box(50.0, 450.0, (2,), float64)\n"}
+,{"stream_name":"stdout","time":178.758848262,"data":"    scale: Box(20.0, 60.0, (), float32)\n"}
+,{"stream_name":"stdout","time":178.941935882,"data":"10:47:32.288 | WARNING (2825, stable_worldmodel.envs.pusht.env) | The action space sample method is being overridden to improve sampling. This is a temporary fix and will be removed in future versions.\n"}
+,{"stream_name":"stdout","time":178.941976767,"data":"10:47:32.301 | INFO    (2825, stable_worldmodel.world) | 🌍🌍🌍 World swm/PushT-v1 initialized 🌍🌍🌍\n"}
+,{"stream_name":"stdout","time":178.941986176,"data":"10:47:32.302 | INFO    (2825, stable_worldmodel.world) | 🕹️ 🕹️ 🕹️ Action space 🕹️ 🕹️ 🕹️\n"}
+,{"stream_name":"stdout","time":178.941995467,"data":"10:47:32.302 | INFO    (2825, stable_worldmodel.world) | Box(-1.0, 1.0, (1, 2), float32)\n"}
+,{"stream_name":"stdout","time":178.941998601,"data":"10:47:32.302 | INFO    (2825, stable_worldmodel.world) | 👁️ 👁️ 👁️ Observation space 👁️ 👁️ 👁️\n"}
+,{"stream_name":"stdout","time":178.942001769,"data":"10:47:32.302 | INFO    (2825, stable_worldmodel.world) | Dict('proprio': Box(0.0, 512.0, (1, 4), float64), 'state': Box(0.0, [[512.         512.         512.         512.           6.28318531\n"}
+,{"stream_name":"stdout","time":178.942005004,"data":"  512.         512.        ]], (1, 7), float64))\n"}
+,{"stream_name":"stdout","time":178.942008059,"data":"10:47:32.302 | INFO    (2825, stable_worldmodel.world) | ⚗️ ⚗️ ⚗️ Variation space ⚗️ ⚗️ ⚗️\n"}
+,{"stream_name":"stdout","time":178.94201113,"data":"agent:\n"}
+,{"stream_name":"stdout","time":178.942013807,"data":"    angle: Box(-6.283185307179586, 6.283185307179586, (), float64)\n"}
+,{"stream_name":"stdout","time":178.942016698,"data":"    color: Box(0, 255, (3,), uint8)\n"}
+,{"stream_name":"stdout","time":178.942019387,"data":"    scale: Box(20.0, 60.0, (), float32)\n"}
+,{"stream_name":"stdout","time":178.942022059,"data":"    shape: Discrete(8)\n"}
+,{"stream_name":"stdout","time":178.942024765,"data":"    start_position: Box(50.0, 450.0, (2,), float64)\n"}
+,{"stream_name":"stdout","time":178.942043735,"data":"    velocity: Box(0.0, 512.0, (2,), float64)\n"}
+,{"stream_name":"stdout","time":178.942046653,"data":"background:\n"}
+,{"stream_name":"stdout","time":178.942049313,"data":"    color: Box(0, 255, (3,), uint8)\n"}
+,{"stream_name":"stdout","time":178.942051967,"data":"block:\n"}
+,{"stream_name":"stdout","time":178.942054641,"data":"    angle: Box(-6.283185307179586, 6.283185307179586, (), float64)\n"}
+,{"stream_name":"stdout","time":178.942057406,"data":"    color: Box(0, 255, (3,), uint8)\n"}
+,{"stream_name":"stdout","time":178.942060118,"data":"    scale: Box(20.0, 60.0, (), float32)\n"}
+,{"stream_name":"stdout","time":178.942062773,"data":"    shape: Discrete(7, start=1)\n"}
+,{"stream_name":"stdout","time":178.942065407,"data":"    start_position: Box(100.0, 400.0, (2,), float64)\n"}
+,{"stream_name":"stdout","time":178.942068127,"data":"goal:\n"}
+,{"stream_name":"stdout","time":178.942070833,"data":"    angle: Box(-6.283185307179586, 6.283185307179586, (), float64)\n"}
+,{"stream_name":"stdout","time":178.942073555,"data":"    color: Box(0, 255, (3,), uint8)\n"}
+,{"stream_name":"stdout","time":178.94207617,"data":"    position: Box(50.0, 450.0, (2,), float64)\n"}
+,{"stream_name":"stdout","time":178.942078934,"data":"    scale: Box(20.0, 60.0, (), float32)\n"}
+,{"stream_name":"stderr","time":188.288977967,"data":"/usr/local/lib/python3.13/dist-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers\n"}
+,{"stream_name":"stderr","time":188.289002753,"data":"  warnings.warn(f\"Importing from {__name__} is deprecated, please import via timm.layers\", FutureWarning)\n"}
+,{"stream_name":"stderr","time":188.296674379,"data":"/usr/local/lib/python3.13/dist-packages/timm/models/helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models\n"}
+,{"stream_name":"stderr","time":188.296759434,"data":"  warnings.warn(f\"Importing from {__name__} is deprecated, please import via timm.models\", FutureWarning)\n"}
+,{"stream_name":"stderr","time":188.491256949,"data":"/usr/local/lib/python3.13/dist-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers\n"}
+,{"stream_name":"stderr","time":188.491293307,"data":"  warnings.warn(f\"Importing from {__name__} is deprecated, please import via timm.layers\", FutureWarning)\n"}
+,{"stream_name":"stderr","time":188.491299804,"data":"/usr/local/lib/python3.13/dist-packages/timm/models/helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models\n"}
+,{"stream_name":"stderr","time":188.491304711,"data":"  warnings.warn(f\"Importing from {__name__} is deprecated, please import via timm.models\", FutureWarning)\n"}
+,{"stream_name":"stderr","time":188.491309163,"data":"\n"}
+,{"stream_name":"stderr","time":188.491384955,"data":"/usr/local/lib/python3.13/dist-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers\n"}
+,{"stream_name":"stderr","time":188.491389112,"data":"  warnings.warn(f\"Importing from {__name__} is deprecated, please import via timm.layers\", FutureWarning)\n"}
+,{"stream_name":"stderr","time":188.491392038,"data":"/usr/local/lib/python3.13/dist-packages/timm/models/helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models\n"}
+,{"stream_name":"stderr","time":188.491395066,"data":"  warnings.warn(f\"Importing from {__name__} is deprecated, please import via timm.models\", FutureWarning)\n"}
+,{"stream_name":"stdout","time":199.332032287,"data":"10:47:52.882 | INFO    (2825, stable_pretraining) | 🛢️🛢️🛢️ Loaded raw dataset 'pusht_expert_train' from 1 shards 🛢️🛢️🛢️\n"}
+,{"stream_name":"stdout","time":199.543906244,"data":"10:47:52.882 | INFO    (2825, stable_pretraining) | 🛢️🛢️🛢️ Loaded raw dataset 'pusht_expert_train' from 1 shards 🛢️🛢️🛢️\n"}
+,{"stream_name":"stderr","time":236.651191131,"data":"/usr/local/lib/python3.13/dist-packages/gymnasium/spaces/box.py:424: UserWarning: \u001b[33mWARN: Casting input x to numpy array.\u001b[0m\n"}
+,{"stream_name":"stderr","time":236.651243367,"data":"  gym.logger.warn(\"Casting input x to numpy array.\")\n"}
+,{"stream_name":"stderr","time":236.859293104,"data":"/usr/local/lib/python3.13/dist-packages/gymnasium/spaces/box.py:424: UserWarning: \u001b[33mWARN: Casting input x to numpy array.\u001b[0m\n"}
+,{"stream_name":"stderr","time":236.85933111,"data":"  gym.logger.warn(\"Casting input x to numpy array.\")\n"}
+,{"stream_name":"stderr","time":236.85933783,"data":"\n"}
+,{"stream_name":"stderr","time":236.859342787,"data":"/usr/local/lib/python3.13/dist-packages/gymnasium/spaces/box.py:424: UserWarning: \u001b[33mWARN: Casting input x to numpy array.\u001b[0m\n"}
+,{"stream_name":"stderr","time":236.85934821,"data":"  gym.logger.warn(\"Casting input x to numpy array.\")\n"}
+,{"stream_name":"stdout","time":283.513358987,"data":"[SAVED] {'roll_idx': 0, 'episode_idx': 3, 'start_step': 54, 'solved': True, 'steps_to_success': 24, 'final_coverage_pct': 68.23, 'max_coverage_pct': 76.02, 'latent_return': -108.24, 'files': ['/kaggle/working/videos/ac/pusht_ac_isdist_s0_idx0_ep3_t54.gif', '/kaggle/working/videos/ac/pusht_ac_isdist_s0_idx0_ep3_t54.mp4']}\n"}
+,{"stream_name":"stdout","time":283.513397662,"data":"[SAVED] {'roll_idx': 1, 'episode_idx': 1, 'start_step': 32, 'solved': True, 'steps_to_success': 18, 'final_coverage_pct': 88.76, 'max_coverage_pct': 88.76, 'latent_return': -88.485, 'files': ['/kaggle/working/videos/ac/pusht_ac_isdist_s0_idx1_ep1_t32.gif', '/kaggle/working/videos/ac/pusht_ac_isdist_s0_idx1_ep1_t32.mp4']}\n"}
+,{"stream_name":"stdout","time":283.513405688,"data":"[SAVED] {'roll_idx': 2, 'episode_idx': 41, 'start_step': 23, 'solved': True, 'steps_to_success': 4, 'final_coverage_pct': 92.05, 'max_coverage_pct': 92.05, 'latent_return': -220.989, 'files': ['/kaggle/working/videos/ac/pusht_ac_isdist_s0_idx2_ep41_t23.gif', '/kaggle/working/videos/ac/pusht_ac_isdist_s0_idx2_ep41_t23.mp4']}\n"}
+,{"stream_name":"stdout","time":283.513876685,"data":"Manifest written to: /kaggle/working/videos/ac/pusht_ac_isdist_s0_manifest.json\n"}
+,{"stream_name":"stdout","time":283.721321358,"data":"[SAVED] {'roll_idx': 0, 'episode_idx': 3, 'start_step': 54, 'solved': True, 'steps_to_success': 24, 'final_coverage_pct': 68.23, 'max_coverage_pct': 76.02, 'latent_return': -108.24, 'files': ['/kaggle/working/videos/ac/pusht_ac_isdist_s0_idx0_ep3_t54.gif', '/kaggle/working/videos/ac/pusht_ac_isdist_s0_idx0_ep3_t54.mp4']}\n"}
+,{"stream_name":"stdout","time":283.721352217,"data":"[SAVED] {'roll_idx': 1, 'episode_idx': 1, 'start_step': 32, 'solved': True, 'steps_to_success': 18, 'final_coverage_pct': 88.76, 'max_coverage_pct': 88.76, 'latent_return': -88.485, 'files': ['/kaggle/working/videos/ac/pusht_ac_isdist_s0_idx1_ep1_t32.gif', '/kaggle/working/videos/ac/pusht_ac_isdist_s0_idx1_ep1_t32.mp4']}\n"}
+,{"stream_name":"stdout","time":283.721360222,"data":"[SAVED] {'roll_idx': 2, 'episode_idx': 41, 'start_step': 23, 'solved': True, 'steps_to_success': 4, 'final_coverage_pct': 92.05, 'max_coverage_pct': 92.05, 'latent_return': -220.989, 'files': ['/kaggle/working/videos/ac/pusht_ac_isdist_s0_idx2_ep41_t23.gif', '/kaggle/working/videos/ac/pusht_ac_isdist_s0_idx2_ep41_t23.mp4']}\n"}
+,{"stream_name":"stdout","time":283.721367188,"data":"Manifest written to: /kaggle/working/videos/ac/pusht_ac_isdist_s0_manifest.json\n"}
+,{"stream_name":"stdout","time":286.806766412,"data":"Found 3 rendered GIF(s):\n"}
+,{"stream_name":"stdout","time":286.806809003,"data":" - /kaggle/working/videos/ac/pusht_ac_isdist_s0_idx0_ep3_t54.gif\n"}
+,{"stream_name":"stdout","time":286.818966784,"data":" - /kaggle/working/videos/ac/pusht_ac_isdist_s0_idx1_ep1_t32.gif\n"}
+,{"stream_name":"stdout","time":286.828474007,"data":" - /kaggle/working/videos/ac/pusht_ac_isdist_s0_idx2_ep41_t23.gif\n"}
+,{"stream_name":"stderr","time":290.280884066,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":290.280933095,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":290.466103031,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":290.466139579,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":291.53718922,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":291.67083531,"data":"[NbConvertApp] Writing 1338135 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":295.043244729,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":295.764204673,"data":"[NbConvertApp] Writing 636589 bytes to __results__.html\n"}
+]

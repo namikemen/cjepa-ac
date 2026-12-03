@@ -1,0 +1,17 @@
+{
+  "id": "ikenote/cjepa-g23-week-1",
+  "title": "CJEPA G23 Week 1",
+  "code_file": "cjepa-g23-week-1.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "ikenote/cjepa-pusht-core"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

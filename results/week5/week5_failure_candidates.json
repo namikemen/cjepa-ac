@@ -1,0 +1,226 @@
+{
+  "candidates": [
+    {
+      "role": "ac_win_cem_overshoot",
+      "description": "Both AC solve cleanly (Final >= 86%) while CEM overshoots (Max 82.6% -> Final 4.7%)",
+      "seed": 0,
+      "eval_pos": 25,
+      "episode_idx": 12,
+      "start_step": 50,
+      "outcomes": {
+        "cem": {
+          "success": 0,
+          "final_cov_pct": 4.722974509705684,
+          "max_cov_pct": 82.6245651434128,
+          "overshoot_pct": 77.90159063370712,
+          "steps_to_success": null,
+          "env_return": -6588.767459918709
+        },
+        "ac_is_h3": {
+          "success": 1,
+          "final_cov_pct": 86.48085729165922,
+          "max_cov_pct": 96.70706571272235,
+          "overshoot_pct": 10.226208421063134,
+          "steps_to_success": 26,
+          "env_return": -5309.077199763723,
+          "latent_return": -110.01345717906952
+        },
+        "ac_uni_h3": {
+          "success": 1,
+          "final_cov_pct": 95.22661005034338,
+          "max_cov_pct": 97.37769688749303,
+          "overshoot_pct": 2.1510868371496485,
+          "steps_to_success": 16,
+          "env_return": -5667.257716327867,
+          "latent_return": -87.15964818000793
+        }
+      }
+    },
+    {
+      "role": "cem_win_ac_fail",
+      "description": "CEM solves cleanly (88.3% Final) while both closed-loop AC models stall (<38% Final)",
+      "seed": 0,
+      "eval_pos": 17,
+      "episode_idx": 1,
+      "start_step": 6,
+      "outcomes": {
+        "cem": {
+          "success": 1,
+          "final_cov_pct": 88.2789587336695,
+          "max_cov_pct": 88.46451640800454,
+          "overshoot_pct": 0.185557674335044,
+          "steps_to_success": 23,
+          "env_return": -8167.23586478108
+        },
+        "ac_is_h3": {
+          "success": 0,
+          "final_cov_pct": 29.610872156067913,
+          "max_cov_pct": 43.12210234667328,
+          "overshoot_pct": 13.511230190605367,
+          "steps_to_success": null,
+          "env_return": -12534.477093419542,
+          "latent_return": -291.42529797554016
+        },
+        "ac_uni_h3": {
+          "success": 0,
+          "final_cov_pct": 37.2135744615371,
+          "max_cov_pct": 43.143986766359895,
+          "overshoot_pct": 5.930412304822795,
+          "steps_to_success": null,
+          "env_return": -9185.851767069309,
+          "latent_return": -197.07684183120728
+        }
+      }
+    },
+    {
+      "role": "uniform_win_is_catastrophic",
+      "description": "AC uniform solves (73.6% in 9 steps) while AC r_IS-dist drifts catastrophically (envR=-41,068)",
+      "seed": 0,
+      "eval_pos": 21,
+      "episode_idx": 26,
+      "start_step": 36,
+      "outcomes": {
+        "cem": {
+          "success": 1,
+          "final_cov_pct": 75.25351119645785,
+          "max_cov_pct": 93.96260452172562,
+          "overshoot_pct": 18.709093325267773,
+          "steps_to_success": 24,
+          "env_return": -6532.062225369397
+        },
+        "ac_is_h3": {
+          "success": 0,
+          "final_cov_pct": 40.05290692553325,
+          "max_cov_pct": 83.319495532768,
+          "overshoot_pct": 43.26658860723475,
+          "steps_to_success": null,
+          "env_return": -41068.351950569035,
+          "latent_return": -293.88374304771423
+        },
+        "ac_uni_h3": {
+          "success": 1,
+          "final_cov_pct": 73.56188536751287,
+          "max_cov_pct": 73.56188536751287,
+          "overshoot_pct": 0.0,
+          "steps_to_success": 9,
+          "env_return": -7170.2131802003405,
+          "latent_return": -103.25593841075897
+        }
+      }
+    },
+    {
+      "role": "all_solve_speed_advantage",
+      "description": "All 3 solve, with AC solving 3.8-4.6x fewer steps (5-6 vs 23) and ~167x lower latency",
+      "seed": 0,
+      "eval_pos": 29,
+      "episode_idx": 44,
+      "start_step": 25,
+      "outcomes": {
+        "cem": {
+          "success": 1,
+          "final_cov_pct": 90.5135844289454,
+          "max_cov_pct": 91.18981793148443,
+          "overshoot_pct": 0.67623350253902,
+          "steps_to_success": 23,
+          "env_return": -3924.695487113542
+        },
+        "ac_is_h3": {
+          "success": 1,
+          "final_cov_pct": 96.66256777435603,
+          "max_cov_pct": 96.86586857171588,
+          "overshoot_pct": 0.2033007973598444,
+          "steps_to_success": 6,
+          "env_return": -2596.30323129957,
+          "latent_return": -65.0137335062027
+        },
+        "ac_uni_h3": {
+          "success": 1,
+          "final_cov_pct": 89.12735549805186,
+          "max_cov_pct": 94.50165865522084,
+          "overshoot_pct": 5.374303157168981,
+          "steps_to_success": 5,
+          "env_return": -2493.31600313988,
+          "latent_return": -68.68785727024078
+        }
+      }
+    },
+    {
+      "role": "seed4_is_catastrophic",
+      "description": "Seed-4 AC r_IS-dist late-t0 failure (envR=-29,571) vs CEM & AC uniform solving",
+      "seed": 4,
+      "eval_pos": 45,
+      "episode_idx": 32,
+      "start_step": 71,
+      "outcomes": {
+        "cem": {
+          "success": 1,
+          "final_cov_pct": 73.93394713034057,
+          "max_cov_pct": 75.1041569201511,
+          "overshoot_pct": 1.170209789810528,
+          "steps_to_success": 25,
+          "env_return": -5336.858559027019
+        },
+        "ac_is_h3": {
+          "success": 0,
+          "final_cov_pct": 53.4618686502847,
+          "max_cov_pct": 53.4618686502847,
+          "overshoot_pct": 0.0,
+          "steps_to_success": null,
+          "env_return": -29571.090607147227,
+          "latent_return": -288.5833623409271
+        },
+        "ac_uni_h3": {
+          "success": 1,
+          "final_cov_pct": 66.74631899775513,
+          "max_cov_pct": 85.2680547804947,
+          "overshoot_pct": 18.52173578273957,
+          "steps_to_success": 14,
+          "env_return": -7871.485216289286,
+          "latent_return": -101.76230192184448
+        }
+      }
+    }
+  ],
+  "temporal_ws_episodes": [
+    {
+      "seed": 0,
+      "eval_pos": 29,
+      "run_name": "cjepa_ac_pusht_isdist_s0",
+      "role": "clean_solve"
+    },
+    {
+      "seed": 0,
+      "eval_pos": 21,
+      "run_name": "cjepa_ac_pusht_isdist_s0",
+      "role": "s0_catastrophic_drift"
+    },
+    {
+      "seed": 4,
+      "eval_pos": 45,
+      "run_name": "cjepa_ac_pusht_isdist_s4",
+      "role": "s4_catastrophic_failure"
+    }
+  ],
+  "compare_rollouts_episodes": [
+    {
+      "seed": 0,
+      "eval_pos": 25,
+      "role": "ac_win_cem_overshoot"
+    },
+    {
+      "seed": 0,
+      "eval_pos": 17,
+      "role": "cem_win_ac_fail"
+    },
+    {
+      "seed": 0,
+      "eval_pos": 21,
+      "role": "uniform_win_is_catastrophic"
+    },
+    {
+      "seed": 0,
+      "eval_pos": 29,
+      "role": "all_solve_speed_advantage"
+    }
+  ]
+}

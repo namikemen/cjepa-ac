@@ -1,0 +1,305 @@
+{
+  "num_seeds": 5,
+  "total_episodes": 250,
+  "total_solved": 187,
+  "available_video_episodes": [],
+  "unique_episodes_across_seeds": 48,
+  "unique_episode_start_pairs_across_seeds": 243,
+  "bootstrap_config": {
+    "n_boot": 5000,
+    "ci": 0.95,
+    "rng_seed": 42
+  },
+  "per_seed": [
+    {
+      "seed": 0,
+      "run_name": "cjepa_ac_pusht_uniform_s0",
+      "source_file": "cjepa_ac_pusht_uniform_s0.json",
+      "method": "ac",
+      "policy": "pusht_videosaur_1_epoch_30",
+      "reward_tag": "uniform",
+      "device": "cuda",
+      "num_episodes": 50,
+      "num_solved": 42,
+      "unique_episodes": 28,
+      "unique_episode_start_pairs": 50,
+      "available_video_episodes": null,
+      "success_rate": 84.0,
+      "coverage_final_pct": 77.71194046287532,
+      "coverage_max_pct": 84.75558267719525,
+      "steps_to_success_solved": 14.142857142857142,
+      "steps_to_success_capped": 19.88,
+      "inference_per_env_step_ms": 6.352449034617306,
+      "inference_per_decision_ms": 25.409796138469225,
+      "env_return_mean": -7975.2466820944055,
+      "latent_return_mean": -115.71374311208724,
+      "wall_time_sec": 136.0124000400001
+    },
+    {
+      "seed": 1,
+      "run_name": "cjepa_ac_pusht_uniform_s1",
+      "source_file": "cjepa_ac_pusht_uniform_s1.json",
+      "method": "ac",
+      "policy": "pusht_videosaur_1_epoch_30",
+      "reward_tag": "uniform",
+      "device": "cuda",
+      "num_episodes": 50,
+      "num_solved": 38,
+      "unique_episodes": 30,
+      "unique_episode_start_pairs": 50,
+      "available_video_episodes": null,
+      "success_rate": 76.0,
+      "coverage_final_pct": 75.17088324809521,
+      "coverage_max_pct": 87.93073530670645,
+      "steps_to_success_solved": 21.473684210526315,
+      "steps_to_success_capped": 28.32,
+      "inference_per_env_step_ms": 6.5080490896123315,
+      "inference_per_decision_ms": 26.032196358449326,
+      "env_return_mean": -7286.671675203303,
+      "latent_return_mean": -113.42203204512596,
+      "wall_time_sec": 134.50198391400045
+    },
+    {
+      "seed": 2,
+      "run_name": "cjepa_ac_pusht_uniform_s2",
+      "source_file": "cjepa_ac_pusht_uniform_s2.json",
+      "method": "ac",
+      "policy": "pusht_videosaur_1_epoch_30",
+      "reward_tag": "uniform",
+      "device": "cuda",
+      "num_episodes": 50,
+      "num_solved": 35,
+      "unique_episodes": 35,
+      "unique_episode_start_pairs": 50,
+      "available_video_episodes": null,
+      "success_rate": 70.0,
+      "coverage_final_pct": 69.87821776532637,
+      "coverage_max_pct": 76.96590652831296,
+      "steps_to_success_solved": 15.6,
+      "steps_to_success_capped": 25.92,
+      "inference_per_env_step_ms": 5.907510864244614,
+      "inference_per_decision_ms": 23.630043456978456,
+      "env_return_mean": -8438.176754420507,
+      "latent_return_mean": -127.77703687489033,
+      "wall_time_sec": 127.001932535999
+    },
+    {
+      "seed": 3,
+      "run_name": "cjepa_ac_pusht_uniform_s3",
+      "source_file": "cjepa_ac_pusht_uniform_s3.json",
+      "method": "ac",
+      "policy": "pusht_videosaur_1_epoch_30",
+      "reward_tag": "uniform",
+      "device": "cuda",
+      "num_episodes": 50,
+      "num_solved": 39,
+      "unique_episodes": 35,
+      "unique_episode_start_pairs": 50,
+      "available_video_episodes": null,
+      "success_rate": 78.0,
+      "coverage_final_pct": 74.97486662253101,
+      "coverage_max_pct": 85.0652151472747,
+      "steps_to_success_solved": 17.71794871794872,
+      "steps_to_success_capped": 24.82,
+      "inference_per_env_step_ms": 6.895251416552548,
+      "inference_per_decision_ms": 27.581005666210192,
+      "env_return_mean": -7140.672426358177,
+      "latent_return_mean": -108.8232103407383,
+      "wall_time_sec": 151.22467849500026
+    },
+    {
+      "seed": 4,
+      "run_name": "cjepa_ac_pusht_uniform_s4",
+      "source_file": "cjepa_ac_pusht_uniform_s4.json",
+      "method": "ac",
+      "policy": "pusht_videosaur_1_epoch_30",
+      "reward_tag": "uniform",
+      "device": "cuda",
+      "num_episodes": 50,
+      "num_solved": 33,
+      "unique_episodes": 31,
+      "unique_episode_start_pairs": 50,
+      "available_video_episodes": null,
+      "success_rate": 66.0,
+      "coverage_final_pct": 76.75664929982106,
+      "coverage_max_pct": 83.96613388233311,
+      "steps_to_success_solved": 15.787878787878787,
+      "steps_to_success_capped": 27.42,
+      "inference_per_env_step_ms": 5.791155355389212,
+      "inference_per_decision_ms": 23.16462142155685,
+      "env_return_mean": -8092.135355498408,
+      "latent_return_mean": -122.42786616206169,
+      "wall_time_sec": 129.28444781600047
+    }
+  ],
+  "metrics": {
+    "success_rate": {
+      "n_seeds": 5,
+      "mean": 74.8,
+      "sample_sd": 7.014271166700072,
+      "seed_iqm": 74.66666666666667,
+      "seed_mean_ci95": [
+        69.2,
+        80.0
+      ],
+      "num_episodes_total": 250,
+      "episode_mean": 74.8,
+      "episode_mean_ci95": [
+        69.2,
+        80.0
+      ],
+      "episode_iqm": 99.2063492063492,
+      "episode_iqm_ci95": [
+        88.0952380952381,
+        100.0
+      ],
+      "total_solved": 187,
+      "total_episodes": 250
+    },
+    "coverage_final_pct": {
+      "n_seeds": 5,
+      "mean": 74.89851147972979,
+      "sample_sd": 3.027020988883709,
+      "seed_iqm": 75.63413305681576,
+      "seed_mean_ci95": [
+        72.31243716877907,
+        76.8216125546976
+      ],
+      "num_episodes_total": 250,
+      "episode_mean": 74.8985114797298,
+      "episode_mean_ci95": [
+        72.31243716877907,
+        76.8216125546976
+      ],
+      "episode_iqm": 79.22134747942953,
+      "episode_iqm_ci95": [
+        77.3033296626179,
+        81.21724706320542
+      ]
+    },
+    "coverage_max_pct": {
+      "n_seeds": 5,
+      "mean": 83.73671470836449,
+      "sample_sd": 4.070911774463057,
+      "seed_iqm": 84.59564390226768,
+      "seed_mean_ci95": [
+        80.14370348188177,
+        86.56471098994544
+      ],
+      "num_episodes_total": 250,
+      "episode_mean": 83.7367147083645,
+      "episode_mean_ci95": [
+        80.14370348188176,
+        86.56471098994544
+      ],
+      "episode_iqm": 88.01628814117308,
+      "episode_iqm_ci95": [
+        85.43979111340268,
+        88.9620563536287
+      ]
+    },
+    "steps_to_success_solved": {
+      "n_seeds": 5,
+      "mean": 16.94447377184219,
+      "sample_sd": 2.8331249578004036,
+      "seed_iqm": 16.36860916860917,
+      "seed_mean_ci95": [
+        15.054718614718615,
+        19.25637169847696
+      ]
+    },
+    "steps_to_success_capped": {
+      "n_seeds": 5,
+      "mean": 25.272,
+      "sample_sd": 3.301593554633884,
+      "seed_iqm": 26.05333333333333,
+      "seed_mean_ci95": [
+        22.556,
+        27.48
+      ],
+      "num_episodes_total": 250,
+      "episode_mean": 25.272,
+      "episode_mean_ci95": [
+        22.556,
+        27.48
+      ],
+      "episode_iqm": 21.1984126984127,
+      "episode_iqm_ci95": [
+        16.96825396825397,
+        24.77777777777778
+      ]
+    },
+    "inference_per_env_step_ms": {
+      "n_seeds": 5,
+      "mean": 6.290883152083202,
+      "sample_sd": 0.45080887948331866,
+      "seed_iqm": 6.256002996158084,
+      "seed_mean_ci95": [
+        5.9499562947769915,
+        6.6318100093894135
+      ]
+    },
+    "inference_per_decision_ms": {
+      "n_seeds": 5,
+      "mean": 25.163532608332808,
+      "sample_sd": 1.8032355179332746,
+      "seed_iqm": 25.024011984632335,
+      "seed_mean_ci95": [
+        23.799825179107966,
+        26.527240037557654
+      ]
+    },
+    "env_return_mean": {
+      "n_seeds": 5,
+      "mean": -7786.58057871496,
+      "sample_sd": 552.4134433250246,
+      "seed_iqm": -7784.684570932038,
+      "seed_mean_ci95": [
+        -8207.174180386446,
+        -7360.164861955249
+      ],
+      "num_episodes_total": 250,
+      "episode_mean": -7786.58057871496,
+      "episode_mean_ci95": [
+        -8207.174180386448,
+        -7360.164861955249
+      ],
+      "episode_iqm": -6911.568758133369,
+      "episode_iqm_ci95": [
+        -7338.090995487796,
+        -6490.545402092548
+      ]
+    },
+    "latent_return_mean": {
+      "n_seeds": 5,
+      "mean": -117.6327777069807,
+      "sample_sd": 7.498673505083399,
+      "seed_iqm": -117.1878804397583,
+      "seed_mean_ci95": [
+        -123.22470983719825,
+        -112.04084557676315
+      ],
+      "num_episodes_total": 250,
+      "episode_mean": -117.6327777069807,
+      "episode_mean_ci95": [
+        -123.22470983719826,
+        -112.04084557676315
+      ],
+      "episode_iqm": -101.2706715464592,
+      "episode_iqm_ci95": [
+        -103.78757630454169,
+        -99.0226583130776
+      ]
+    },
+    "wall_time_sec": {
+      "n_seeds": 5,
+      "mean": 135.60508856020004,
+      "sample_sd": 9.477857421740142,
+      "seed_iqm": 133.266277256667,
+      "seed_mean_ci95": [
+        129.41494892359987,
+        143.49209344300033
+      ]
+    }
+  }
+}

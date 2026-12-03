@@ -1,0 +1,244 @@
+{
+  "exec_steps_values": [
+    1,
+    2,
+    5
+  ],
+  "cem_reference": {
+    "num_seeds": 5,
+    "total_episodes": 250,
+    "success_rate_mean": 75.6,
+    "success_rate_sd": 3.286335345030997,
+    "success_rate_iqm": 75.33333333333333,
+    "success_rate_ci95": [
+      73.2,
+      78.4
+    ],
+    "final_cov_mean": 67.15266883652863,
+    "final_cov_sd": 3.7995564671360986,
+    "final_cov_iqm": 74.45506160352706,
+    "final_cov_ci95": [
+      71.7618196317857,
+      76.7907353398824
+    ],
+    "max_cov_mean": 81.21222054113984,
+    "max_cov_iqm": 84.91861663583717,
+    "overshoot_mean": 14.059551704611216,
+    "overshoot_iqm": 7.131412455816151,
+    "overshoot_ci95": [
+      5.372544099797254,
+      8.850654084956798
+    ],
+    "steps_solved_mean": 22.278139293139294,
+    "steps_capped_mean": 29.048000000000002,
+    "latency_ms_mean": 952.5970883106914,
+    "latency_ms_sd": 43.66701691580205,
+    "decision_ms_mean": 94858.31585093847,
+    "env_return_mean": -6773.725724063019,
+    "latent_return_mean": null
+  },
+  "methods": {
+    "ac_is_h3": {
+      "1": {
+        "num_seeds": 5,
+        "total_episodes": 250,
+        "success_rate_mean": 73.6,
+        "success_rate_sd": 11.523888232710346,
+        "success_rate_iqm": 73.33333333333333,
+        "success_rate_ci95": [
+          64.4,
+          82.8
+        ],
+        "final_cov_mean": 71.99471731971171,
+        "final_cov_sd": 7.370003355851729,
+        "final_cov_iqm": 78.35863317416216,
+        "final_cov_ci95": [
+          72.29519155686289,
+          84.49596217600246
+        ],
+        "max_cov_mean": 83.2151075811502,
+        "max_cov_iqm": 88.27035345900747,
+        "overshoot_mean": 11.220390261438505,
+        "overshoot_iqm": 4.7219403756411165,
+        "overshoot_ci95": [
+          2.8963793031780867,
+          6.559325422246237
+        ],
+        "steps_solved_mean": 15.931872271545592,
+        "steps_capped_mean": 24.928,
+        "latency_ms_mean": 6.177490885686194,
+        "latency_ms_sd": 0.291652338220128,
+        "decision_ms_mean": 24.709963542744777,
+        "env_return_mean": -9353.362465367632,
+        "latent_return_mean": -132.41716870367526
+      },
+      "2": {
+        "num_seeds": 5,
+        "total_episodes": 250,
+        "success_rate_mean": 79.2,
+        "success_rate_sd": 10.639548862616309,
+        "success_rate_iqm": 78.0,
+        "success_rate_ci95": [
+          71.2,
+          87.2
+        ],
+        "final_cov_mean": 69.98357927579023,
+        "final_cov_sd": 9.524324829934226,
+        "final_cov_iqm": 77.40356830548504,
+        "final_cov_ci95": [
+          67.49088692855396,
+          84.11499807521244
+        ],
+        "max_cov_mean": 83.37238635399981,
+        "max_cov_iqm": 88.339410204157,
+        "overshoot_mean": 13.38880707820959,
+        "overshoot_iqm": 6.748672592918169,
+        "overshoot_ci95": [
+          3.5477245926974703,
+          11.60521590816671
+        ],
+        "steps_solved_mean": 16.496640145419867,
+        "steps_capped_mean": 23.416,
+        "latency_ms_mean": 3.468455773230464,
+        "latency_ms_sd": 0.03158818405755931,
+        "decision_ms_mean": 27.726872264611167,
+        "env_return_mean": -8182.408492884625,
+        "latent_return_mean": -127.49174416661262
+      },
+      "5": {
+        "num_seeds": 5,
+        "total_episodes": 250,
+        "success_rate_mean": 78.8,
+        "success_rate_sd": 4.604345773288535,
+        "success_rate_iqm": 78.66666666666667,
+        "success_rate_ci95": [
+          75.2,
+          82.4
+        ],
+        "final_cov_mean": 63.3736597040875,
+        "final_cov_sd": 8.387465236147879,
+        "final_cov_iqm": 69.83069204860611,
+        "final_cov_ci95": [
+          61.73742842529647,
+          77.45432774493032
+        ],
+        "max_cov_mean": 81.1582539108784,
+        "max_cov_iqm": 86.79407652284426,
+        "overshoot_mean": 17.784594206790885,
+        "overshoot_iqm": 9.300024860841171,
+        "overshoot_ci95": [
+          5.003831050862183,
+          15.608278755207515
+        ],
+        "steps_solved_mean": 16.774427755281415,
+        "steps_capped_mean": 23.82,
+        "latency_ms_mean": 1.6393279134623788,
+        "latency_ms_sd": 0.017782268707565146,
+        "decision_ms_mean": 32.70452676000087,
+        "env_return_mean": -8200.137364027858,
+        "latent_return_mean": -125.86726802182197
+      }
+    },
+    "ac_uni_h3": {
+      "1": {
+        "num_seeds": 5,
+        "total_episodes": 250,
+        "success_rate_mean": 74.8,
+        "success_rate_sd": 7.014271166700072,
+        "success_rate_iqm": 74.66666666666667,
+        "success_rate_ci95": [
+          69.6,
+          80.0
+        ],
+        "final_cov_mean": 74.89851147972979,
+        "final_cov_sd": 3.027020988883709,
+        "final_cov_iqm": 79.22134747942953,
+        "final_cov_ci95": [
+          77.06147626546988,
+          81.21724706320542
+        ],
+        "max_cov_mean": 83.73671470836449,
+        "max_cov_iqm": 88.01628814117308,
+        "overshoot_mean": 8.8382032286347,
+        "overshoot_iqm": 4.57979843963133,
+        "overshoot_ci95": [
+          3.2760560996930717,
+          6.714541632972511
+        ],
+        "steps_solved_mean": 16.94447377184219,
+        "steps_capped_mean": 25.272,
+        "latency_ms_mean": 6.290883152083202,
+        "latency_ms_sd": 0.45080887948331866,
+        "decision_ms_mean": 25.163532608332808,
+        "env_return_mean": -7786.58057871496,
+        "latent_return_mean": -117.6327777069807
+      },
+      "2": {
+        "num_seeds": 5,
+        "total_episodes": 250,
+        "success_rate_mean": 80.4,
+        "success_rate_sd": 7.402702209328699,
+        "success_rate_iqm": 80.0,
+        "success_rate_ci95": [
+          74.8,
+          86.4
+        ],
+        "final_cov_mean": 70.52747057950108,
+        "final_cov_sd": 2.7104535449129377,
+        "final_cov_iqm": 76.08370173021264,
+        "final_cov_ci95": [
+          74.2991062905109,
+          77.7341201646853
+        ],
+        "max_cov_mean": 82.97239638242799,
+        "max_cov_iqm": 87.84538207225879,
+        "overshoot_mean": 12.44492580292691,
+        "overshoot_iqm": 6.847677174828604,
+        "overshoot_ci95": [
+          4.843356185318781,
+          9.530739395006458
+        ],
+        "steps_solved_mean": 16.408524307190156,
+        "steps_capped_mean": 22.988,
+        "latency_ms_mean": 3.4455409646153172,
+        "latency_ms_sd": 0.016551570564522212,
+        "decision_ms_mean": 27.543254644307336,
+        "env_return_mean": -7841.156907855348,
+        "latent_return_mean": -117.39760682618619
+      },
+      "5": {
+        "num_seeds": 5,
+        "total_episodes": 250,
+        "success_rate_mean": 84.0,
+        "success_rate_sd": 5.477225575051661,
+        "success_rate_iqm": 84.66666666666667,
+        "success_rate_ci95": [
+          80.0,
+          88.0
+        ],
+        "final_cov_mean": 64.38955757291588,
+        "final_cov_sd": 3.326657125033066,
+        "final_cov_iqm": 71.48168132625536,
+        "final_cov_ci95": [
+          67.75390705757127,
+          75.31552832818213
+        ],
+        "max_cov_mean": 80.94939378220435,
+        "max_cov_iqm": 85.56681451115891,
+        "overshoot_mean": 16.559836209288477,
+        "overshoot_iqm": 8.840987118659216,
+        "overshoot_ci95": [
+          6.623498594096975,
+          10.883015673768622
+        ],
+        "steps_solved_mean": 16.874978077121852,
+        "steps_capped_mean": 22.204,
+        "latency_ms_mean": 1.6586706044619093,
+        "latency_ms_sd": 0.05703907295013204,
+        "decision_ms_mean": 33.093004323073515,
+        "env_return_mean": -7908.37081083383,
+        "latent_return_mean": -115.51952460145951
+      }
+    }
+  }
+}

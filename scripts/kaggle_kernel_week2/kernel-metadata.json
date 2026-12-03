@@ -1,0 +1,19 @@
+{
+  "id": "ikenote/cjepa-g23-week-2",
+  "title": "CJEPA G23 Week 2",
+  "code_file": "cjepa-g23-week-2.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "ikenote/cjepa-pusht-core"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [
+    "ikenote/cjepa-g23-stage-slots"
+  ],
+  "model_sources": []
+}

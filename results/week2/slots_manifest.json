@@ -1,0 +1,226 @@
+{
+  "source_slots_repo": "HazelNam/CJEPA",
+  "source_slots_file": "pusht_videosaur_slots.pkl",
+  "meta_sources": {
+    "action": "/kaggle/input/datasets/ikenote/cjepa-pusht-core/pusht_expert_action_meta.pkl",
+    "proprio": "/kaggle/input/datasets/ikenote/cjepa-pusht-core/pusht_expert_proprio_meta.pkl",
+    "state": "/kaggle/input/datasets/ikenote/cjepa-pusht-core/pusht_expert_state_meta.pkl"
+  },
+  "out_dir": "/kaggle/working/pusht_slots_mmap",
+  "splits": {
+    "train": {
+      "num_episodes": 18685,
+      "total_frames": 2336736,
+      "slots_shape": [
+        2336736,
+        4,
+        128
+      ],
+      "actions_shape": [
+        2336736,
+        2
+      ],
+      "proprios_shape": [
+        2336736,
+        4
+      ],
+      "states_shape": [
+        2336736,
+        7
+      ],
+      "missing_in_action_or_proprio": 0,
+      "missing_in_slots": 0,
+      "length_mismatches": 0,
+      "nan_counts": {
+        "slots": 0,
+        "actions_raw": 0,
+        "proprios_raw": 0,
+        "states_raw": 0
+      },
+      "action_min": [
+        -1.4947075843811035,
+        -1.4655311107635498
+      ],
+      "action_max": [
+        2.0426697731018066,
+        1.7920565605163574
+      ],
+      "proprio_min": [
+        -153.00656127929688,
+        -90.59517669677734,
+        -558.1359252929688,
+        -546.04541015625
+      ],
+      "proprio_max": [
+        666.1377563476562,
+        723.6395263671875,
+        762.6093139648438,
+        669.1609497070312
+      ],
+      "computed_norm_stats": {
+        "action_mean": [
+          -0.007812564379916166,
+          0.006860687229453032
+        ],
+        "action_std": [
+          0.2084674428450152,
+          0.20674862637362296
+        ],
+        "proprio_mean": [
+          228.81245369927174,
+          292.23052136298617,
+          -2.9210027281011395,
+          2.5487800014440247
+        ],
+        "proprio_std": [
+          103.37358807129927,
+          98.92548714281936,
+          77.50031831485028,
+          76.86427067236123
+        ]
+      },
+      "first_episode_id": "0_pixels.mp4",
+      "last_episode_id": "18684_pixels.mp4"
+    },
+    "val": {
+      "num_episodes": 21,
+      "total_frames": 2514,
+      "slots_shape": [
+        2514,
+        4,
+        128
+      ],
+      "actions_shape": [
+        2514,
+        2
+      ],
+      "proprios_shape": [
+        2514,
+        4
+      ],
+      "states_shape": [
+        2514,
+        7
+      ],
+      "missing_in_action_or_proprio": 0,
+      "missing_in_slots": 0,
+      "length_mismatches": 0,
+      "nan_counts": {
+        "slots": 0,
+        "actions_raw": 0,
+        "proprios_raw": 0,
+        "states_raw": 0
+      },
+      "action_min": [
+        -0.8836627006530762,
+        -0.8122848272323608
+      ],
+      "action_max": [
+        0.9513473510742188,
+        1.1388061046600342
+      ],
+      "proprio_min": [
+        13.45642375946045,
+        67.14715576171875,
+        -329.3400573730469,
+        -302.18292236328125
+      ],
+      "proprio_max": [
+        486.4609680175781,
+        480.0474853515625,
+        355.3055114746094,
+        425.6864318847656
+      ],
+      "computed_norm_stats": {
+        "action_mean": [
+          -0.016773781090778674,
+          0.006151371921598271
+        ],
+        "action_std": [
+          0.20631327668509838,
+          0.20726859123648508
+        ],
+        "proprio_mean": [
+          232.02145129646112,
+          304.0439718059822,
+          -6.305327491739924,
+          2.3425363424245575
+        ],
+        "proprio_std": [
+          102.5966915147775,
+          89.90176095360823,
+          76.68247671216686,
+          77.04778611102228
+        ]
+      },
+      "first_episode_id": "0_pixels.mp4",
+      "last_episode_id": "20_pixels.mp4"
+    }
+  },
+  "norm_stats": {
+    "action_mean": [
+      -0.007812564379916166,
+      0.006860687229453032
+    ],
+    "action_std": [
+      0.2084674428450152,
+      0.20674862637362296
+    ],
+    "proprio_mean": [
+      228.81245369927174,
+      292.23052136298617,
+      -2.9210027281011395,
+      2.5487800014440247
+    ],
+    "proprio_std": [
+      103.37358807129927,
+      98.92548714281936,
+      77.50031831485028,
+      76.86427067236123
+    ]
+  },
+  "buffer_verification": {
+    "train": {
+      "num_episodes": 18685,
+      "num_transitions": 2056461,
+      "z_hist_shape": [
+        8,
+        3,
+        4,
+        128
+      ],
+      "z_next_finite": true
+    },
+    "val": {
+      "num_episodes": 21,
+      "num_transitions": 2199,
+      "z_hist_shape": [
+        8,
+        3,
+        4,
+        128
+      ],
+      "z_next_finite": true
+    }
+  },
+  "file_sizes_mb": {
+    "diagnostics_states/train_ep_ids.json": 0.35,
+    "diagnostics_states/train_states.npy": 62.4,
+    "diagnostics_states/val_ep_ids.json": 0.0,
+    "diagnostics_states/val_states.npy": 0.07,
+    "norm_stats.json": 0.0,
+    "train/actions.npy": 17.83,
+    "train/ep_ids.json": 0.35,
+    "train/ep_lengths.npy": 0.14,
+    "train/ep_starts.npy": 0.14,
+    "train/proprios.npy": 35.66,
+    "train/slots.npy": 4563.94,
+    "val/actions.npy": 0.02,
+    "val/ep_ids.json": 0.0,
+    "val/ep_lengths.npy": 0.0,
+    "val/ep_starts.npy": 0.0,
+    "val/proprios.npy": 0.04,
+    "val/slots.npy": 4.91
+  },
+  "total_staged_gb": 4.913
+}

@@ -1,0 +1,3 @@
+[submodule "cjepa"]
+	path = cjepa
+	url = https://github.com/galilai-group/cjepa.git

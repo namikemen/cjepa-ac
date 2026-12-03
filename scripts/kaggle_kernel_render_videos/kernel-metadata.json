@@ -1,0 +1,20 @@
+{
+  "id": "ikenote/cjepa-g23-render-pusht-videos",
+  "title": "CJEPA G23 Render PushT Videos",
+  "code_file": "cjepa-g23-render-videos.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "ikenote/cjepa-pusht-core"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [
+    "ikenote/cjepa-g23-week-1",
+    "ikenote/cjepa-g23-week-3"
+  ],
+  "model_sources": []
+}

@@ -1,0 +1,7 @@
+run_name,method,policy,reward_tag,seed,num_episodes,success_rate,coverage_final_mean,coverage_max_mean,steps_to_success_mean_solved,steps_to_success_mean_capped,inference_per_env_step_ms,inference_per_decision_ms,env_return_mean,latent_return_mean,total_eval_wall_time_sec
+cjepa_cem_pusht_l2_smoke_s0,cem,pusht_videosaur_1_epoch_30,l2,0,4,50.0000,54.8877,74.4401,21.0000,35.5000,235.1495,23230.3759,-6112.7044,,54.51
+cjepa_cem_pusht_l2_s0,cem,pusht_videosaur_1_epoch_30,l2,0,50,74.0000,65.4527,81.7923,21.3514,28.8000,966.1562,96182.1835,-7003.8538,,2616.54
+cjepa_cem_pusht_l2_s1,cem,pusht_videosaur_1_epoch_30,l2,1,50,80.0000,72.4099,83.2101,22.6750,28.1400,986.5582,98229.8815,-6908.4208,,2669.68
+cjepa_cem_pusht_l2_s2,cem,pusht_videosaur_1_epoch_30,l2,2,50,78.0000,68.0293,82.4755,22.3846,28.4600,954.3140,95000.3351,-6443.0162,,2586.51
+cjepa_cem_pusht_l2_s3,cem,pusht_videosaur_1_epoch_30,l2,3,50,72.0000,62.0530,81.4809,22.2500,30.0200,978.3518,97407.1740,-6731.9732,,2652.95
+cjepa_cem_pusht_l2_s4,cem,pusht_videosaur_1_epoch_30,l2,4,50,74.0000,67.8185,77.1023,22.7297,29.8200,877.6052,87472.0052,-6781.3646,,2378.03

@@ -1,0 +1,195 @@
+{
+  "policy": "pusht_videosaur_1_epoch_30",
+  "cache_dir": "/kaggle/working/swm_cache",
+  "repo_dir": "/kaggle/working/cjepa",
+  "added_sys_paths": [
+    "/kaggle/working/cjepa/src/third_party/stable-pretraining",
+    "/kaggle/working/cjepa/src/third_party/stable-worldmodel"
+  ],
+  "device": "cuda",
+  "checkpoint_path": "/kaggle/working/swm_cache/pusht_videosaur_1_epoch_30_object.ckpt",
+  "checkpoint_exists": true,
+  "hf_configs_patched": 13,
+  "model_class": "CausalWM_AP",
+  "param_counts": {
+    "encoder": 22451456,
+    "slot_attention": 347008,
+    "initializer": 256,
+    "predictor": 3590528,
+    "proprio_encoder": 640,
+    "action_encoder": 1408,
+    "decoder": 0,
+    "total": 26391296
+  },
+  "model_config": {
+    "history_size": 3,
+    "num_pred": 1,
+    "use_hungarian": true,
+    "hungarian_cost_type": "mse",
+    "encoder_image_size": 196,
+    "proprio_encoder": {
+      "in_chans": 4,
+      "emb_dim": 128,
+      "num_frames": 1,
+      "tubelet_size": 1
+    },
+    "action_encoder": {
+      "in_chans": 10,
+      "emb_dim": 128,
+      "num_frames": 1,
+      "tubelet_size": 1,
+      "inferred_action_block_if_2d": 5
+    },
+    "predictor": {
+      "class": "MaskedSlot_AP_Predictor",
+      "num_slots": 6,
+      "slot_dim": 128,
+      "history_frames": 3,
+      "pred_frames": 1,
+      "total_frames": 4,
+      "num_masked_slots": 1,
+      "future_action_conditioning": false,
+      "transformer_depth": 6,
+      "transformer_heads": 16
+    }
+  },
+  "encode_audit": {
+    "input_pixels_shape": [
+      2,
+      1,
+      3,
+      196,
+      196
+    ],
+    "pixels_embed_shape": [
+      2,
+      1,
+      4,
+      128
+    ],
+    "proprio_embed_shape": [
+      2,
+      1,
+      128
+    ],
+    "action_embed_shape": [
+      2,
+      1,
+      128
+    ],
+    "embed_shape": [
+      2,
+      1,
+      6,
+      128
+    ],
+    "num_visual_slots": 4,
+    "num_total_tokens_per_frame": 6,
+    "token_count_matches_predictor": true
+  },
+  "predictor_inference_audit": {
+    "input_shape": [
+      2,
+      3,
+      6,
+      128
+    ],
+    "fp32_output_shape": [
+      2,
+      1,
+      6,
+      128
+    ],
+    "fp32_finite": true,
+    "fp32_min": -1.3051718473434448,
+    "fp32_max": 1.0376367568969727,
+    "fp16_output_shape": [
+      2,
+      1,
+      6,
+      128
+    ],
+    "fp16_finite": true,
+    "fp16_min": -1.3046875,
+    "fp16_max": 1.037109375
+  },
+  "attention_audit": {
+    "num_layers_returned": 6,
+    "last_layer_attn_shape": [
+      2,
+      24,
+      24
+    ],
+    "attn_finite": true,
+    "max_row_sum_err": 5.960464477539063e-08,
+    "sample_interaction_weights_unmasked": [
+      [
+        0.2114316076040268,
+        0.2518344223499298,
+        0.25983792543411255,
+        0.27689605951309204
+      ],
+      [
+        0.2577488124370575,
+        0.292402058839798,
+        0.226237952709198,
+        0.22361119091510773
+      ]
+    ],
+    "has_attention_probing": true,
+    "attention_probing_out_shape": [
+      2,
+      4,
+      6,
+      128
+    ],
+    "attention_probing_masked_indices": [
+      1
+    ],
+    "attention_probing_num_keys": 8
+  },
+  "dataset_audit": {
+    "dataset_name": "pusht_expert_train",
+    "path": "/kaggle/working/swm_cache/pusht_expert_train",
+    "exists": true,
+    "num_rows": 2336736,
+    "num_episodes": 18685,
+    "columns": [
+      "episode_idx",
+      "step_idx",
+      "action",
+      "state",
+      "proprio",
+      "pixels"
+    ],
+    "action_shape": [
+      2336736,
+      2
+    ],
+    "action_min": [
+      -1.4947075843811035,
+      -1.4655311107635498
+    ],
+    "action_max": [
+      2.0426697731018066,
+      1.7920565605163574
+    ],
+    "proprio_shape": [
+      2336736,
+      4
+    ],
+    "proprio_min": [
+      -153.00656127929688,
+      -90.59517669677734,
+      -558.1359252929688,
+      -546.04541015625
+    ],
+    "proprio_max": [
+      666.1377563476562,
+      723.6395263671875,
+      762.6093139648438,
+      669.1609497070312
+    ],
+    "num_pixel_mp4s": 49
+  }
+}

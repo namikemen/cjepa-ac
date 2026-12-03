@@ -1,0 +1,281 @@
+{
+  "num_seeds": 5,
+  "total_episodes": 250,
+  "total_solved": 189,
+  "available_video_episodes": [
+    49
+  ],
+  "unique_episodes_across_seeds": 48,
+  "unique_episode_start_pairs_across_seeds": 243,
+  "bootstrap_config": {
+    "n_boot": 5000,
+    "ci": 0.95,
+    "rng_seed": 42
+  },
+  "per_seed": [
+    {
+      "seed": 0,
+      "run_name": "cjepa_cem_pusht_l2_s0",
+      "source_file": "cjepa_cem_pusht_l2_s0.json",
+      "method": "cem",
+      "policy": "pusht_videosaur_1_epoch_30",
+      "reward_tag": "l2",
+      "device": "cuda",
+      "num_episodes": 50,
+      "num_solved": 37,
+      "unique_episodes": 28,
+      "unique_episode_start_pairs": 50,
+      "available_video_episodes": 49,
+      "success_rate": 74.0,
+      "coverage_final_pct": 65.45267838544432,
+      "coverage_max_pct": 81.79227160599945,
+      "steps_to_success_solved": 21.35135135135135,
+      "steps_to_success_capped": 28.8,
+      "inference_per_env_step_ms": 966.1561731461537,
+      "inference_per_decision_ms": 96182.18345669229,
+      "env_return_mean": -7003.853826431854,
+      "wall_time_sec": 2616.5357568769996
+    },
+    {
+      "seed": 1,
+      "run_name": "cjepa_cem_pusht_l2_s1",
+      "source_file": "cjepa_cem_pusht_l2_s1.json",
+      "method": "cem",
+      "policy": "pusht_videosaur_1_epoch_30",
+      "reward_tag": "l2",
+      "device": "cuda",
+      "num_episodes": 50,
+      "num_solved": 40,
+      "unique_episodes": 30,
+      "unique_episode_start_pairs": 50,
+      "available_video_episodes": 49,
+      "success_rate": 80.0,
+      "coverage_final_pct": 72.40989305930115,
+      "coverage_max_pct": 83.2101069969718,
+      "steps_to_success_solved": 22.675,
+      "steps_to_success_capped": 28.14,
+      "inference_per_env_step_ms": 986.5581704111555,
+      "inference_per_decision_ms": 98229.88148023073,
+      "env_return_mean": -6908.420799812776,
+      "wall_time_sec": 2669.6812973069996
+    },
+    {
+      "seed": 2,
+      "run_name": "cjepa_cem_pusht_l2_s2",
+      "source_file": "cjepa_cem_pusht_l2_s2.json",
+      "method": "cem",
+      "policy": "pusht_videosaur_1_epoch_30",
+      "reward_tag": "l2",
+      "device": "cuda",
+      "num_episodes": 50,
+      "num_solved": 39,
+      "unique_episodes": 35,
+      "unique_episode_start_pairs": 50,
+      "available_video_episodes": 49,
+      "success_rate": 78.0,
+      "coverage_final_pct": 68.02926799923873,
+      "coverage_max_pct": 82.47551896150839,
+      "steps_to_success_solved": 22.384615384615383,
+      "steps_to_success_capped": 28.46,
+      "inference_per_env_step_ms": 954.3140371642356,
+      "inference_per_decision_ms": 95000.33512096161,
+      "env_return_mean": -6443.016220278168,
+      "wall_time_sec": 2586.505522366
+    },
+    {
+      "seed": 3,
+      "run_name": "cjepa_cem_pusht_l2_s3",
+      "source_file": "cjepa_cem_pusht_l2_s3.json",
+      "method": "cem",
+      "policy": "pusht_videosaur_1_epoch_30",
+      "reward_tag": "l2",
+      "device": "cuda",
+      "num_episodes": 50,
+      "num_solved": 36,
+      "unique_episodes": 35,
+      "unique_episode_start_pairs": 50,
+      "available_video_episodes": 49,
+      "success_rate": 72.0,
+      "coverage_final_pct": 62.05302102662709,
+      "coverage_max_pct": 81.48088258050996,
+      "steps_to_success_solved": 22.25,
+      "steps_to_success_capped": 30.02,
+      "inference_per_env_step_ms": 978.3518114649979,
+      "inference_per_decision_ms": 97407.17400484615,
+      "env_return_mean": -6731.973213389309,
+      "wall_time_sec": 2652.9481374380002
+    },
+    {
+      "seed": 4,
+      "run_name": "cjepa_cem_pusht_l2_s4",
+      "source_file": "cjepa_cem_pusht_l2_s4.json",
+      "method": "cem",
+      "policy": "pusht_videosaur_1_epoch_30",
+      "reward_tag": "l2",
+      "device": "cuda",
+      "num_episodes": 50,
+      "num_solved": 37,
+      "unique_episodes": 31,
+      "unique_episode_start_pairs": 50,
+      "available_video_episodes": 49,
+      "success_rate": 74.0,
+      "coverage_final_pct": 67.81848371203186,
+      "coverage_max_pct": 77.10232256070962,
+      "steps_to_success_solved": 22.72972972972973,
+      "steps_to_success_capped": 29.82,
+      "inference_per_env_step_ms": 877.6052493669144,
+      "inference_per_decision_ms": 87472.0051919615,
+      "env_return_mean": -6781.3645604029925,
+      "wall_time_sec": 2378.033867934
+    }
+  ],
+  "metrics": {
+    "success_rate": {
+      "n_seeds": 5,
+      "mean": 75.6,
+      "sample_sd": 3.286335345030997,
+      "seed_iqm": 75.33333333333333,
+      "seed_mean_ci95": [
+        73.2,
+        78.0
+      ],
+      "num_episodes_total": 250,
+      "episode_mean": 75.6,
+      "episode_mean_ci95": [
+        73.2,
+        78.0
+      ],
+      "episode_iqm": 100.0,
+      "episode_iqm_ci95": [
+        96.03174603174604,
+        100.0
+      ],
+      "total_solved": 189,
+      "total_episodes": 250
+    },
+    "coverage_final_pct": {
+      "n_seeds": 5,
+      "mean": 67.15266883652863,
+      "sample_sd": 3.7995564671360986,
+      "seed_iqm": 67.10014336557164,
+      "seed_mean_ci95": [
+        64.12439543316191,
+        70.1423251125173
+      ],
+      "num_episodes_total": 250,
+      "episode_mean": 67.15266883652862,
+      "episode_mean_ci95": [
+        64.12439543316191,
+        70.1423251125173
+      ],
+      "episode_iqm": 74.45506160352706,
+      "episode_iqm_ci95": [
+        71.65633282893005,
+        76.7907353398824
+      ]
+    },
+    "coverage_max_pct": {
+      "n_seeds": 5,
+      "mean": 81.21222054113984,
+      "sample_sd": 2.3920374750455995,
+      "seed_iqm": 81.9162243826726,
+      "seed_mean_ci95": [
+        79.05267384482944,
+        82.64297284058287
+      ],
+      "num_episodes_total": 250,
+      "episode_mean": 81.21222054113984,
+      "episode_mean_ci95": [
+        79.05267384482943,
+        82.64297284058287
+      ],
+      "episode_iqm": 84.91861663583717,
+      "episode_iqm_ci95": [
+        83.61527838488918,
+        86.19632440836968
+      ]
+    },
+    "steps_to_success_solved": {
+      "n_seeds": 5,
+      "mean": 22.278139293139294,
+      "sample_sd": 0.5550894544998706,
+      "seed_iqm": 22.43653846153846,
+      "seed_mean_ci95": [
+        21.79581081081081,
+        22.63881496881497
+      ]
+    },
+    "steps_to_success_capped": {
+      "n_seeds": 5,
+      "mean": 29.048000000000002,
+      "sample_sd": 0.8325382874078521,
+      "seed_iqm": 29.026666666666667,
+      "seed_mean_ci95": [
+        28.4,
+        29.695999999999998
+      ],
+      "num_episodes_total": 250,
+      "episode_mean": 29.048,
+      "episode_mean_ci95": [
+        28.4,
+        29.696
+      ],
+      "episode_iqm": 23.904761904761905,
+      "episode_iqm_ci95": [
+        23.26984126984127,
+        25.49206349206349
+      ]
+    },
+    "inference_per_env_step_ms": {
+      "n_seeds": 5,
+      "mean": 952.5970883106914,
+      "sample_sd": 43.66701691580205,
+      "seed_iqm": 966.2740072584625,
+      "seed_mean_ci95": [
+        913.0963193459953,
+        979.1952273796921
+      ]
+    },
+    "inference_per_decision_ms": {
+      "n_seeds": 5,
+      "mean": 94858.31585093847,
+      "sample_sd": 4306.811835421463,
+      "seed_iqm": 96196.56419416668,
+      "seed_mean_ci95": [
+        90964.70494033846,
+        97491.25888536921
+      ]
+    },
+    "env_return_mean": {
+      "n_seeds": 5,
+      "mean": -6773.725724063019,
+      "sample_sd": 213.4666875609187,
+      "seed_iqm": -6807.25285786836,
+      "seed_mean_ci95": [
+        -6930.391098499529,
+        -6603.766804210054
+      ],
+      "num_episodes_total": 250,
+      "episode_mean": -6773.725724063021,
+      "episode_mean_ci95": [
+        -6930.39109849953,
+        -6603.766804210054
+      ],
+      "episode_iqm": -6478.943432392252,
+      "episode_iqm_ci95": [
+        -6721.9426787631355,
+        -6238.568249772337
+      ]
+    },
+    "wall_time_sec": {
+      "n_seeds": 5,
+      "mean": 2580.7409163844,
+      "sample_sd": 117.82287862553167,
+      "seed_iqm": 2618.6631388936667,
+      "seed_mean_ci95": [
+        2474.7110527212003,
+        2652.3589252733996
+      ]
+    }
+  }
+}

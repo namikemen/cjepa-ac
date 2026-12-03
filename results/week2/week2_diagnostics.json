@@ -1,0 +1,436 @@
+{
+  "policy": "pusht_videosaur_1_epoch_30",
+  "device": "cuda",
+  "hf_configs_patched": 13,
+  "resolved_cache_dir": "/kaggle/working/swm_cache",
+  "resolved_slots_dir": "/kaggle/input/notebooks/ikenote/cjepa-g23-stage-slots/pusht_slots_mmap",
+  "recommended_is_dist_variant": "is_dist_all_both",
+  "hungarian_benchmark": {
+    "batch_size": 300,
+    "num_slots": 4,
+    "slot_dim": 128,
+    "max_abs_cost_diff": 2.384185791015625e-07,
+    "max_abs_reorder_diff": 0.0,
+    "upstream_cpu_1_cem_step_ms": 977.5267218000181,
+    "vectorized_gpu_1_cem_step_ms": 1.6888559999870267,
+    "speedup_x": 578.8099884226525
+  },
+  "correlation_diagnostics": {
+    "num_val_episodes_evaluated": 21,
+    "num_transitions_evaluated": 449,
+    "variants": {
+      "uniform_dist": {
+        "config": {
+          "mode": "uniform_dist",
+          "use_hungarian": true,
+          "align_next_to_curr": true,
+          "cost_type": "mse",
+          "normalize_by_dim": false,
+          "potential_shaping": false,
+          "gamma": 0.99,
+          "reward_scale": 1.0,
+          "layer_mode": "last",
+          "aux_mode": "action_proprio",
+          "direction": "future_to_aux",
+          "norm_mode": "l1",
+          "sharpness_power": 1.0,
+          "temperature": 1.0,
+          "eps": 1e-12
+        },
+        "target": "coverage_pct",
+        "pooled_spearman_cov": 0.6805994380336687,
+        "pooled_pearson_cov": 0.6681642532950961,
+        "pooled_spearman_neg_pose": 0.7565127725012244,
+        "pooled_pearson_neg_pose": 0.676187713998188,
+        "pooled_spearman_progress": 0.6979983243584948,
+        "pooled_pearson_progress": 0.6653565599765341,
+        "within_ep_spearman_mean": 0.6885189352387341,
+        "within_ep_spearman_ci95": [
+          0.5682449914322218,
+          0.7918392541178564
+        ],
+        "within_ep_pearson_mean": 0.7430298817144416,
+        "within_ep_pearson_ci95": [
+          0.6627583860039943,
+          0.8074186222660084
+        ],
+        "reward_mean": -3.8977054027977394,
+        "reward_std": 2.265122210702103
+      },
+      "is_dist_last_ap": {
+        "config": {
+          "mode": "is_dist",
+          "use_hungarian": true,
+          "align_next_to_curr": true,
+          "cost_type": "mse",
+          "normalize_by_dim": false,
+          "potential_shaping": false,
+          "gamma": 0.99,
+          "reward_scale": 1.0,
+          "layer_mode": "last",
+          "aux_mode": "action_proprio",
+          "direction": "future_to_aux",
+          "norm_mode": "l1",
+          "sharpness_power": 1.0,
+          "temperature": 1.0,
+          "eps": 1e-12
+        },
+        "target": "coverage_pct",
+        "pooled_spearman_cov": 0.602008753440754,
+        "pooled_pearson_cov": 0.5982301461308535,
+        "pooled_spearman_neg_pose": 0.6988125671400367,
+        "pooled_pearson_neg_pose": 0.6338025778465202,
+        "pooled_spearman_progress": 0.6721318924015249,
+        "pooled_pearson_progress": 0.6493953104453648,
+        "within_ep_spearman_mean": 0.6473637477421165,
+        "within_ep_spearman_ci95": [
+          0.517565087681765,
+          0.7560367630241596
+        ],
+        "within_ep_pearson_mean": 0.6989891642380397,
+        "within_ep_pearson_ci95": [
+          0.6069887497191289,
+          0.7724179013466879
+        ],
+        "reward_mean": -4.8348143931088305,
+        "reward_std": 2.854353963740261,
+        "weight_stats": {
+          "mean_entropy_nats": 1.3342249847593761,
+          "uniform_entropy_nats": 1.3862943611198906,
+          "mean_max_w": 0.387423479840869,
+          "mean_min_w": 0.18160517655667804
+        }
+      },
+      "is_dist_all_ap": {
+        "config": {
+          "mode": "is_dist",
+          "use_hungarian": true,
+          "align_next_to_curr": true,
+          "cost_type": "mse",
+          "normalize_by_dim": false,
+          "potential_shaping": false,
+          "gamma": 0.99,
+          "reward_scale": 1.0,
+          "layer_mode": "mean_all",
+          "aux_mode": "action_proprio",
+          "direction": "future_to_aux",
+          "norm_mode": "l1",
+          "sharpness_power": 1.0,
+          "temperature": 1.0,
+          "eps": 1e-12
+        },
+        "target": "coverage_pct",
+        "pooled_spearman_cov": 0.6115985965770453,
+        "pooled_pearson_cov": 0.6060088635204671,
+        "pooled_spearman_neg_pose": 0.7025242130714671,
+        "pooled_pearson_neg_pose": 0.6425171882083193,
+        "pooled_spearman_progress": 0.6714760441590586,
+        "pooled_pearson_progress": 0.6493073949910476,
+        "within_ep_spearman_mean": 0.662207553263228,
+        "within_ep_spearman_ci95": [
+          0.5353279672734407,
+          0.7672384649333243
+        ],
+        "within_ep_pearson_mean": 0.7026214167593754,
+        "within_ep_pearson_ci95": [
+          0.6156069029309348,
+          0.772332163926225
+        ],
+        "reward_mean": -4.742741906563264,
+        "reward_std": 2.821557659698335,
+        "weight_stats": {
+          "mean_entropy_nats": 1.3492043983368647,
+          "uniform_entropy_nats": 1.3862943611198906,
+          "mean_max_w": 0.37018316984176636,
+          "mean_min_w": 0.1991141481058938
+        }
+      },
+      "is_dist_last_action": {
+        "config": {
+          "mode": "is_dist",
+          "use_hungarian": true,
+          "align_next_to_curr": true,
+          "cost_type": "mse",
+          "normalize_by_dim": false,
+          "potential_shaping": false,
+          "gamma": 0.99,
+          "reward_scale": 1.0,
+          "layer_mode": "last",
+          "aux_mode": "action_only",
+          "direction": "future_to_aux",
+          "norm_mode": "l1",
+          "sharpness_power": 1.0,
+          "temperature": 1.0,
+          "eps": 1e-12
+        },
+        "target": "coverage_pct",
+        "pooled_spearman_cov": 0.5815127270566424,
+        "pooled_pearson_cov": 0.5785394407057473,
+        "pooled_spearman_neg_pose": 0.6850936492461099,
+        "pooled_pearson_neg_pose": 0.6163145790823494,
+        "pooled_spearman_progress": 0.6645733971826578,
+        "pooled_pearson_progress": 0.640137127980265,
+        "within_ep_spearman_mean": 0.6511005826277859,
+        "within_ep_spearman_ci95": [
+          0.5207849520272373,
+          0.7584208059025068
+        ],
+        "within_ep_pearson_mean": 0.6909287406550211,
+        "within_ep_pearson_ci95": [
+          0.5983532331526927,
+          0.7642581526411527
+        ],
+        "reward_mean": -4.9079866085392325,
+        "reward_std": 2.883560900234185,
+        "weight_stats": {
+          "mean_entropy_nats": 1.3188016812006633,
+          "uniform_entropy_nats": 1.3862943611198906,
+          "mean_max_w": 0.40138703442755197,
+          "mean_min_w": 0.1750451596010299
+        }
+      },
+      "is_dist_all_both": {
+        "config": {
+          "mode": "is_dist",
+          "use_hungarian": true,
+          "align_next_to_curr": true,
+          "cost_type": "mse",
+          "normalize_by_dim": false,
+          "potential_shaping": false,
+          "gamma": 0.99,
+          "reward_scale": 1.0,
+          "layer_mode": "mean_all",
+          "aux_mode": "action_proprio",
+          "direction": "both",
+          "norm_mode": "l1",
+          "sharpness_power": 1.0,
+          "temperature": 1.0,
+          "eps": 1e-12
+        },
+        "target": "coverage_pct",
+        "pooled_spearman_cov": 0.639910686687828,
+        "pooled_pearson_cov": 0.6325995357010894,
+        "pooled_spearman_neg_pose": 0.7284676198575688,
+        "pooled_pearson_neg_pose": 0.6610299152693213,
+        "pooled_spearman_progress": 0.6875532749081298,
+        "pooled_pearson_progress": 0.6640277798393872,
+        "within_ep_spearman_mean": 0.6770060201827424,
+        "within_ep_spearman_ci95": [
+          0.5548804872661435,
+          0.7805103082523962
+        ],
+        "within_ep_pearson_mean": 0.7198091729732917,
+        "within_ep_pearson_ci95": [
+          0.6355076017663621,
+          0.788052101763717
+        ],
+        "reward_mean": -4.234086935929041,
+        "reward_std": 2.466834767934757,
+        "weight_stats": {
+          "mean_entropy_nats": 1.3777097293308802,
+          "uniform_entropy_nats": 1.3862943611198906,
+          "mean_max_w": 0.30224092659496127,
+          "mean_min_w": 0.21844103222801572
+        }
+      },
+      "is_dist_sharp2": {
+        "config": {
+          "mode": "is_dist",
+          "use_hungarian": true,
+          "align_next_to_curr": true,
+          "cost_type": "mse",
+          "normalize_by_dim": false,
+          "potential_shaping": false,
+          "gamma": 0.99,
+          "reward_scale": 1.0,
+          "layer_mode": "mean_all",
+          "aux_mode": "action_proprio",
+          "direction": "future_to_aux",
+          "norm_mode": "l1",
+          "sharpness_power": 2.0,
+          "temperature": 1.0,
+          "eps": 1e-12
+        },
+        "target": "coverage_pct",
+        "pooled_spearman_cov": 0.5515781434633016,
+        "pooled_pearson_cov": 0.5503998047430757,
+        "pooled_spearman_neg_pose": 0.6534492062779421,
+        "pooled_pearson_neg_pose": 0.6074239686081445,
+        "pooled_spearman_progress": 0.6442260600981107,
+        "pooled_pearson_progress": 0.6295760836370012,
+        "within_ep_spearman_mean": 0.6296910635492085,
+        "within_ep_spearman_ci95": [
+          0.5017692839149624,
+          0.7355010722912135
+        ],
+        "within_ep_pearson_mean": 0.6679644063538015,
+        "within_ep_pearson_ci95": [
+          0.5768062684692915,
+          0.7404260903138838
+        ],
+        "reward_mean": -5.690427504828353,
+        "reward_std": 3.4765071809767707,
+        "weight_stats": {
+          "mean_entropy_nats": 1.2275309449150449,
+          "uniform_entropy_nats": 1.3862943611198906,
+          "mean_max_w": 0.5076547137328556,
+          "mean_min_w": 0.14747904808748336
+        }
+      },
+      "unaligned_uniform": {
+        "config": {
+          "mode": "uniform_dist",
+          "use_hungarian": false,
+          "align_next_to_curr": true,
+          "cost_type": "mse",
+          "normalize_by_dim": false,
+          "potential_shaping": false,
+          "gamma": 0.99,
+          "reward_scale": 1.0,
+          "layer_mode": "last",
+          "aux_mode": "action_proprio",
+          "direction": "future_to_aux",
+          "norm_mode": "l1",
+          "sharpness_power": 1.0,
+          "temperature": 1.0,
+          "eps": 1e-12
+        },
+        "target": "coverage_pct",
+        "pooled_spearman_cov": 0.6805994380336687,
+        "pooled_pearson_cov": 0.6681642532950961,
+        "pooled_spearman_neg_pose": 0.7565127725012244,
+        "pooled_pearson_neg_pose": 0.676187713998188,
+        "pooled_spearman_progress": 0.6979983243584948,
+        "pooled_pearson_progress": 0.6653565599765341,
+        "within_ep_spearman_mean": 0.6885189352387341,
+        "within_ep_spearman_ci95": [
+          0.5682449914322218,
+          0.7918392541178564
+        ],
+        "within_ep_pearson_mean": 0.7430298817144416,
+        "within_ep_pearson_ci95": [
+          0.6627583860039943,
+          0.8074186222660084
+        ],
+        "reward_mean": -3.8977054027977394,
+        "reward_std": 2.265122210702103
+      },
+      "is_dist_potential": {
+        "config": {
+          "mode": "is_dist",
+          "use_hungarian": true,
+          "align_next_to_curr": true,
+          "cost_type": "mse",
+          "normalize_by_dim": false,
+          "potential_shaping": true,
+          "gamma": 0.99,
+          "reward_scale": 1.0,
+          "layer_mode": "mean_all",
+          "aux_mode": "action_proprio",
+          "direction": "future_to_aux",
+          "norm_mode": "l1",
+          "sharpness_power": 1.0,
+          "temperature": 1.0,
+          "eps": 1e-12
+        },
+        "target": "delta_coverage_pct",
+        "pooled_spearman_cov": 0.131752807356791,
+        "pooled_pearson_cov": 0.15367748508088155,
+        "pooled_spearman_neg_pose": 0.07814688542586688,
+        "pooled_pearson_neg_pose": 0.039230434247165505,
+        "pooled_spearman_progress": 0.12731600823702405,
+        "pooled_pearson_progress": 0.10427168874304438,
+        "within_ep_spearman_mean": 0.1262609554216876,
+        "within_ep_spearman_ci95": [
+          0.03839081956637297,
+          0.2079043333971642
+        ],
+        "within_ep_pearson_mean": 0.14696382483154397,
+        "within_ep_pearson_ci95": [
+          0.07623251810789008,
+          0.2144707888885547
+        ],
+        "reward_mean": 0.3769892133556655,
+        "reward_std": 1.1719680650972841,
+        "weight_stats": {
+          "mean_entropy_nats": 1.3492043983368647,
+          "uniform_entropy_nats": 1.3862943611198906,
+          "mean_max_w": 0.37018316984176636,
+          "mean_min_w": 0.1991141481058938
+        }
+      }
+    }
+  },
+  "qualitative_viz": {
+    "skipped": false,
+    "png_path": "/kaggle/working/results/week2/ws_slot_masks_viz.png",
+    "samples": [
+      {
+        "episode": 0,
+        "step": 54,
+        "weights": [
+          0.21263231337070465,
+          0.31094035506248474,
+          0.2206265777349472,
+          0.2558007836341858
+        ],
+        "mask_area_gt_025": [
+          0.27551019191741943,
+          0.040816325694322586,
+          0.41836732625961304,
+          0.44387754797935486
+        ]
+      },
+      {
+        "episode": 10,
+        "step": 54,
+        "weights": [
+          0.2221122831106186,
+          0.21640872955322266,
+          0.3055139482021332,
+          0.25596511363983154
+        ],
+        "mask_area_gt_025": [
+          0.41836732625961304,
+          0.26530611515045166,
+          0.040816325694322586,
+          0.4642857015132904
+        ]
+      },
+      {
+        "episode": 100,
+        "step": 54,
+        "weights": [
+          0.255047470331192,
+          0.21504805982112885,
+          0.22305163741111755,
+          0.30685290694236755
+        ],
+        "mask_area_gt_025": [
+          0.47959181666374207,
+          0.4234693646430969,
+          0.2448979616165161,
+          0.030612245202064514
+        ]
+      }
+    ]
+  },
+  "buffer_benchmark": {
+    "train": {
+      "num_episodes": 18685,
+      "num_transitions": 2056461,
+      "batch_size": 256,
+      "batches_benchmarked": 50,
+      "batches_per_sec": 0.06386969463534425,
+      "mean_her_done_rate": 0.048125
+    },
+    "val": {
+      "num_episodes": 21,
+      "num_transitions": 2199,
+      "batch_size": 256,
+      "batches_benchmarked": 20,
+      "batches_per_sec": 86.29313873286434,
+      "mean_her_done_rate": 0.048828125
+    }
+  }
+}
